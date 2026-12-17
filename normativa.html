@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noai, noimageai">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Normativa · Diagnóstico Cruceros en Argentina</title>
+<meta name="description" content="Las normas que alcanzan a un crucero en Argentina, paso a paso: navegación, puertos, pasajeros, abastecimiento, cabotaje, Malvinas y Antártida.">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="envoltura">
+    <p class="sitio-nombre"><a href="index.html">Diagnóstico Cruceros en Argentina</a></p>
+    <nav class="menu" aria-label="Secciones">
+      <a href="index.html" class="inicio">Inicio</a>
+      <a href="cruces.html">Cruces y gráficos</a>
+      <a href="rutas.html">Rutas e itinerarios</a>
+      <a href="indicadores.html">Indicadores económicos</a>
+      <a href="malvinas.html">Malvinas</a>
+      <a href="normativa.html" aria-current="page">Normativa</a>
+      <a href="mapas/index.html">Mapas</a>
+    </nav>
+    <h1>Normativa</h1>
+    <p class="bajada">Las normas que alcanzan a un crucero en Argentina, siguiendo su viaje paso a paso. Cada tarjeta lleva al texto oficial.</p>
+  </div>
+</header>
+
+<main id="principal" class="envoltura norma">
+  <p class="verificado"><strong>Estado verificado el 17/12/2026</strong></p>
+
+  <section class="movimiento" aria-labelledby="t-mov">
+    <h2 id="t-mov">En movimiento</h2>
+    <p class="nota-panel">Cambios en trámite o recientes que pueden modificar lo que sigue.</p>
+    <div id="avisos" class="avisos"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-viaje">
+    <h2 id="t-viaje">El viaje del crucero, paso a paso</h2>
+    <p class="nota-panel">Tocá un paso para ver sus normas, o usá los filtros para buscar en todos los pasos.</p>
+    <div class="pasos" id="pasos" role="group" aria-label="Pasos del viaje"></div>
+    <div class="filtros-norma">
+      <div class="campo"><label for="f-jur">Jurisdicción</label><select id="f-jur"></select></div>
+      <div class="campo"><label for="f-tema">Tema</label><select id="f-tema"></select></div>
+      <button type="button" class="boton secundario" id="limpiar">Limpiar filtros</button>
+    </div>
+    <p id="conteo" class="conteo" aria-live="polite"></p>
+    <div id="tarjetas"></div>
+  </section>
+
+  <section class="aclaraciones-norma" aria-labelledby="t-acl">
+    <h2 id="t-acl">Aclaraciones</h2>
+    <p>Resumen informativo: no reemplaza el texto oficial ni una consulta legal. No incluye todas las normas aplicables; faltan, entre otras, el Código Aduanero, las ordenanzas de Prefectura y los estatutos y tarifas de cada Consorcio.</p>
+  </section>
+</main>
+<script src="js/normativa.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noai, noimageai">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rutas e itinerarios · Diagnóstico Cruceros en Argentina</title>
+<meta name="description" content="De qué puerto llegan y a cuál siguen los cruceros que pasan por Buenos Aires, y el recorrido conocido de cada buque entre Buenos Aires, Puerto Madryn y Ushuaia.">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="envoltura">
+    <p class="sitio-nombre"><a href="index.html">Diagnóstico Cruceros en Argentina</a></p>
+    <nav class="menu" aria-label="Secciones">
+      <a href="index.html" class="inicio">Inicio</a>
+      <a href="cruces.html">Cruces y gráficos</a>
+      <a href="rutas.html" aria-current="page">Rutas e itinerarios</a>
+      <a href="indicadores.html">Indicadores económicos</a>
+      <a href="malvinas.html">Malvinas</a>
+      <a href="normativa.html">Normativa</a>
+      <a href="mapas/index.html">Mapas</a>
+    </nav>
+    <h1>Rutas e itinerarios</h1>
+    <p class="bajada">De qué puerto llegan y a cuál siguen los cruceros que pasan por Buenos Aires, y el recorrido conocido de cada buque. Solo con los datos que hay: no es el itinerario completo.</p>
+  </div>
+</header>
+
+<main id="principal" class="envoltura">
+  <section id="analisis" data-pagina="rutas" data-base="data/" aria-label="Análisis"></section>
+  <section class="panel" aria-labelledby="t-rutas" style="margin-top:20px">
+    <h2 id="t-rutas">Rutas que pasan por Buenos Aires <span class="etiqueta t-programado">Programado</span></h2>
+    <p class="fuente-panel">Fuente: Administración General de Puertos y Agencia Nacional de Puertos y Navegación (ANPYN).
+      Cada recalada trae el puerto anterior y el siguiente. Tipo de dato: programado. Pasá el mouse sobre el mapa y las barras para ver los números.</p>
+    <div class="controles" style="margin:10px 0">
+      <div class="campo"><label for="r-sentido">Qué mostrar</label>
+        <select id="r-sentido">
+          <option value="llegan">De dónde llegan a Buenos Aires</option>
+          <option value="salen">A dónde siguen después de Buenos Aires</option>
+        </select></div>
+      <div class="campo"><label for="r-temp">Temporada</label><select id="r-temp"></select></div>
+      <div class="campo"><label for="r-grupo">Grupo (empresa controlante)</label><select id="r-grupo"></select></div>
+      <div class="campo"><label for="r-linea">Línea (marca de la naviera)</label><select id="r-linea"></select></div>
+    </div>
+    <div class="mapa-y-lado">
+      <div class="grafico mapa" id="r-mapa"></div>
+      <div id="r-lado"></div>
+    </div>
+    <h3 class="subtitulo">Recorridos completos por Buenos Aires (puerto anterior → Buenos Aires → puerto siguiente)</h3>
+    <div id="r-pares"></div>
+    <div id="r-paises"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-it">
+    <h2 id="t-it">Itinerario conocido de un buque</h2>
+    <p class="nota-panel">Junta lo que dicen las tres bases sobre un mismo buque: Buenos Aires (programado, con puerto anterior y siguiente), Puerto Madryn (real, hasta 2024-25) y Ushuaia (programado, solo 2026-27). Los puertos intermedios que no están en estas bases no se conocen.</p>
+    <div class="controles" style="margin:10px 0">
+      <div class="campo"><label for="i-buque">Buque</label><select id="i-buque"></select></div>
+      <div class="campo"><label for="i-temp">Temporada</label><select id="i-temp"></select></div>
+    </div>
+    <div class="mapa-y-lado">
+      <div class="grafico mapa" id="i-mapa"></div>
+      <div id="i-lado"></div>
+    </div>
+    <div id="i-tabla"></div>
+  </section>
+</main>
+
+<script src="lib/d3.min.js"></script>
+<script src="js/rutas.js"></script>
+<script src="js/analisis.js"></script>
+</body>
+</html>

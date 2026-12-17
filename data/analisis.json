@@ -1,0 +1,107 @@
+{
+ "cruces": {
+  "titulo": "Cruces y gráficos",
+  "secciones": [
+   {
+    "titulo": "Qué muestra",
+    "html": "<p>Recaladas, viajes, pasajeros, plazas, tripulantes y arqueo de cada puerto, agrupados como elija quien lee. Cada puerto va en un cuadro aparte porque sus datos son de distinto tipo.</p>"
+   },
+   {
+    "titulo": "Qué dice",
+    "html": "<ul><li><strong>Buenos Aires</strong> (programado): las recaladas programadas bajan de 129 en 2023-24 a 101 en 2026-27, un 22% menos. MSC Cruises y Costa Cruceros son las dos líneas con más recaladas en las cuatro temporadas.</li><li><strong>Puerto Madryn</strong> (real): 2023-24 es la mejor temporada de la serie, con 46 recaladas y 67.153 pasajeros. En 2024-25 hubo 41 recaladas y 53.377 pasajeros. La pandemia se ve en 2021-22, con 4 recaladas y 689 pasajeros.</li><li><strong>Ushuaia</strong> (real): en 2025-26 pasaron 145.477 pasajeros en 556 viajes, un 7,4% menos que en 2024-25 (157.082). Dos de cada tres pasajeros (98.314) viajaron a la Antártida.</li><li>Referencia no oficial para 2025-26, de la Cruise Lines International Association (asociación privada del sector): Buenos Aires 227.553 pasajeros, Ushuaia 218.655 y Puerto Madryn 45.236.</li></ul>"
+   },
+   {
+    "titulo": "Qué no dice / límites",
+    "html": "<ul><li>Tripulantes por pasajero: 1 cada 3 a 4,5 en Buenos Aires, 1 cada 2 en Madryn y 1 cada 1,6 en Ushuaia. No es un error: depende del tipo de buque (en Ushuaia predominan los de expedición y de lujo, con casi un tripulante por pasajero). Por verificar si el Instituto Fueguino de Turismo cuenta a los guías como tripulantes.</li><li>Los pasajeros de Buenos Aires no son un dato real ni homogéneo: salen de un cálculo propio sobre recaladas programadas, y en algunos casos ese campo es la capacidad del buque. 2025-26 no trae pasajeros.</li><li>Madryn no tiene datos oficiales publicados después de 2024-25.</li><li>Ushuaia cuenta viajes, no recaladas. En 2024-25 falta el detalle de un viaje (2.048 pasajeros).</li><li>Las cifras de distintos puertos no se suman entre sí.</li></ul>"
+   },
+   {
+    "titulo": "Fuentes",
+    "html": "<ul><li>Administración General de Puertos y Agencia Nacional de Puertos y Navegación (ANPYN)</li><li>Administración Portuaria Puerto Madryn</li><li>Instituto Fueguino de Turismo</li><li>Cruise Lines International Association (CLIA)</li></ul>"
+   }
+  ]
+ },
+ "indicadores": {
+  "titulo": "Indicadores",
+  "secciones": [
+   {
+    "titulo": "Qué muestra",
+    "html": "<p>Cuánto se concentra cada mercado en pocas navieras, medido con el Índice de Herfindahl-Hirschman y con la participación de las 4 mayores. Y qué parte del turismo antártico mundial pasa por Ushuaia.</p>"
+   },
+   {
+    "titulo": "Qué dice",
+    "html": "<p>Lo que sigue se mide <strong>por línea</strong> (la marca de la naviera), salvo donde dice “por grupo”.</p><ul><li><strong>Ushuaia antártico</strong> (real): la concentración es <strong>baja</strong>. Por línea, el índice da 602 en 2025-26 y 625 en 2024-25; las 4 mayores líneas llevan el 33,4% y el 38,4% de los pasajeros.</li><li><strong>Buenos Aires</strong> (programado): la concentración es <strong>moderada</strong> en tres de las cuatro temporadas. Por línea, el índice va de 1.401 (2025-26) a 2.026 (2024-25). MSC Cruises y Costa Cruceros suman más de la mitad de las recaladas en tres de las cuatro temporadas (en 2025-26, el 49%). Por grupo, en 2026-27 Carnival Corporation tiene el 38,6% y MSC el 28,7%.</li><li><strong>Puerto Madryn</strong> (real): por línea, concentración <strong>moderada</strong> por pasajeros: 2.170 en 2023-24 y 1.509 en 2024-25.</li><li><strong>Por grupo</strong> (la empresa controlante): el resultado cambia si se mide por grupo. Buenos Aires llega a concentración alta en 2024-25 (2.743). Puerto Madryn es alta en 2023-24 (2.778) y 2024-25 (3.002).</li><li><strong>Antártida, todo el mundo</strong> (asociación internacional de operadores antárticos, real): 652 por operador en 2023-24, concentración baja.</li><li><strong>Embudo antártico</strong>: por Ushuaia pasó el 91,3% de los pasajeros antárticos del mundo en 2023-24 (111.497 de 122.072) y el 86,6% en 2025-26 (98.314 de 113.518).</li></ul>"
+   },
+   {
+    "titulo": "Qué no dice / límites",
+    "html": "<ul><li>Línea y grupo son una clasificación propia. Medir por grupo suele dar más concentración que medir por línea.</li><li>Umbrales: se usan los cortes de 1.500 y 2.500 de las guías de Estados Unidos de 2010. Las de 2023 bajaron el corte de concentración alta a 1.800.</li><li>Las empresas sin identificar (“Por verificar”, “Sin asignar”) se cuentan como una sola empresa; eso puede subir un poco el índice.</li><li>Buenos Aires se mide por recaladas programadas, porque el dato de pasajeros no es homogéneo.</li><li>2019-20: la cifra de Ushuaia (86.409) supera al total mundial. Con 68.409 sería coherente; queda por confirmar.</li></ul>"
+   },
+   {
+    "titulo": "Fuentes",
+    "html": "<ul><li>Instituto Fueguino de Turismo</li><li>Asociación Internacional de Operadores Turísticos Antárticos (IAATO)</li><li>Administración General de Puertos y Agencia Nacional de Puertos y Navegación (ANPYN)</li><li>Administración Portuaria Puerto Madryn</li><li>Elaboración propia (índices)</li></ul>"
+   }
+  ]
+ },
+ "malvinas": {
+  "titulo": "Malvinas: cruceros que pasan por las islas",
+  "secciones": [
+   {
+    "titulo": "Qué muestra",
+    "html": "<ul><li>Cuántos pasajeros de cruceros llegan a las Islas Malvinas por temporada desde 1996-97, de qué nacionalidad son, cuánto gastan y en qué tipo de buque llegan.</li><li>Los cruceros que pasan por Buenos Aires y por las islas en el mismo viaje, con sus líneas, grupos, banderas y origen del capital.</li><li>Los visitantes de las Islas Georgias del Sur.</li><li>Junta datos argentinos (programados) con cifras de la administración británica de las islas, no reconocida por Argentina. Cada cifra lleva su etiqueta.</li></ul>"
+   },
+   {
+    "titulo": "Qué dice",
+    "html": "<ul><li>Según la fuente británica, en 2025-26 llegaron 65.197 pasajeros de cruceros a las islas. Son menos que en 2023-24 (73.191, el máximo de la serie) y que en 2024-25 (71.278). La fuente lo atribuye en parte a 18 buques cancelados.</li><li>Por nacionalidad, Estados Unidos es el grupo más numeroso (42% en 2025-26). Argentina queda 8.ª con 1.150 pasajeros, contra 3.061 en 2024-25 (6.ª).</li><li>Los buques de expedición (menos de 500 pasajeros) son la mayoría de las llegadas, pero llevan solo el 25% de los pasajeros en 2025-26. La fuente informa 129 llegadas de buques en la temporada y no aclara si son todas o solo las de expedición: Por verificar.</li><li>En Buenos Aires hay 12 recaladas programadas entre 2023-24 y 2026-27 que llegan desde las islas o siguen hacia ellas. Representan hasta un 4,7% de las recaladas de una temporada. El grupo Norwegian Cruise Line Holdings tiene 7 de esas 12.</li><li>Según los listados programados, en 2024-25 el Norwegian Star llegó 4 veces a Buenos Aires desde las Islas Malvinas. Los datos reales confirman sus escalas previas en Puerto Madryn, pero no el paso por las islas.</li><li>En las Islas Georgias del Sur hubo 15.816 pasajeros en 110 visitas de buques de expedición en 2024-25, el máximo de la serie. No hubo cruceros grandes.</li></ul>"
+   },
+   {
+    "titulo": "Qué no dice / límites",
+    "html": "<ul><li>No dice cuántos cruceros que pasan por las islas salen o terminan en Ushuaia, Puerto Madryn o Buenos Aires. Las bases de Ushuaia y Madryn no traen el puerto anterior ni el siguiente, y las fuentes británicas no traen el puerto de salida.</li><li>Las cifras de las islas y de los puertos argentinos no se pueden sumar: un mismo pasajero puede estar en varias de ellas.</li><li>Los pasajeros de las recaladas de Buenos Aires son un cálculo no homogéneo sobre datos programados, y faltan en 2 de las 12 recaladas.</li><li>La autorización que exige el Decreto 256/2010 no figura en ninguna base: queda Por verificar.</li><li>Las cifras británicas se copiaron tal cual y se controlaron entre publicaciones de distintos años: las temporadas 2019-20 a 2024-25 coinciden.</li></ul>"
+   },
+   {
+    "titulo": "Fuentes",
+    "html": "<ul><li>Falkland Islands Tourist Board (administración británica de las islas, no reconocida por Argentina)</li><li>Government of South Georgia &amp; the South Sandwich Islands (administración británica de las islas, no reconocida por Argentina)</li><li>Administración General de Puertos y Agencia Nacional de Puertos y Navegación (ANPYN)</li><li>Decreto 256/2010 y Constitución Nacional</li></ul>"
+   }
+  ]
+ },
+ "mapas": {
+  "titulo": "Mapas",
+  "secciones": [
+   {
+    "titulo": "Qué muestra",
+    "html": "<p>Seis mapas: pasajeros por puerto, flujos hacia Buenos Aires, transbordadores del Río de la Plata, procedencia de los cruceristas de Ushuaia, origen del capital de las navieras y red patagónica.</p>"
+   },
+   {
+    "titulo": "Qué dice",
+    "html": "<ul><li><strong>Pasajeros por puerto</strong> (no oficial): la Cruise Lines International Association informa para 2025-26: 227.553 pasajeros en Buenos Aires, 218.655 en Ushuaia y 45.236 en Puerto Madryn. Para 2026-27 proyecta 511.410 en total, un 4,1% más.</li><li><strong>Procedencia en Ushuaia</strong> (real): en 2025-26, el 41,8% de los cruceristas vino de Estados Unidos (60.816). Argentina quedó novena, con 1.982 (1,4%), menos de la mitad que en 2024-25 (4.345).</li><li><strong>Origen del capital</strong>: en Buenos Aires 2026-27, 53 de 101 recaladas (52%) son de empresas que cotizan en bolsa sin un accionista de control, y 29 (29%) del grupo MSC (familia Aponte, Suiza e Italia). En los arribos antárticos de Ushuaia 2026-27, 103 de 439 (23,5%) tienen el capital por verificar.</li><li><strong>Transbordadores</strong>: en 2025, Colonia movió 2.135.550 pasajeros (1,9% menos que en 2024) y Montevideo 795.577 (29,8% más).</li></ul>"
+   },
+   {
+    "titulo": "Qué no dice / límites",
+    "html": "<ul><li>Las cifras de pasajeros por puerto son de una asociación privada del sector: no son estadística oficial.</li><li>La Cruise Lines International Association informa 218.655 pasajeros en Ushuaia en 2025-26 y el Instituto Fueguino de Turismo, 145.477. Cuentan de forma distinta y no son comparables.</li><li>La procedencia solo detalla los países que publica la fuente; el resto es un cálculo propio.</li><li>El origen del capital es una clasificación propia. “Secundaria” quiere decir que se infirió de fuentes de segunda mano.</li><li>Transbordadores: la cifra oficial de Colonia y Montevideo (2.931.127 en 2025) difiere en 10.469 de una nota de prensa sobre todos los puertos uruguayos. Se muestran las dos.</li></ul>"
+   },
+   {
+    "titulo": "Fuentes",
+    "html": "<ul><li>Cruise Lines International Association (CLIA)</li><li>Instituto Fueguino de Turismo</li><li>Administración Nacional de Puertos (Uruguay)</li><li>Datamar News (prensa)</li><li>Origen del capital: elaboración propia</li></ul>"
+   }
+  ]
+ },
+ "rutas": {
+  "titulo": "Rutas e itinerarios",
+  "secciones": [
+   {
+    "titulo": "Qué muestra",
+    "html": "<p>De qué puerto llegan y a cuál siguen los cruceros que pasan por Buenos Aires, y el recorrido conocido de cada buque juntando las tres bases.</p>"
+   },
+   {
+    "titulo": "Qué dice",
+    "html": "<ul><li>Buenos Aires depende de Uruguay: en 251 de las 465 recaladas programadas (54%), el puerto anterior es Montevideo.</li><li>El recorrido más común es Montevideo → Buenos Aires → Montevideo: 112 recaladas (24%). Es el circuito corto del Río de la Plata.</li><li>La Patagonia pesa poco en las rutas de Buenos Aires: Ushuaia es el puerto anterior en 22 recaladas (4,7%) y Puerto Madryn en 20 (4,3%).</li><li>Al cruzar las bases, se confirma que el mismo buque estuvo en Madryn o en Ushuaia pocos días antes o después de Buenos Aires en 16 casos (12 en Madryn y 4 en Ushuaia). En 6 casos no se lo encuentra, y en 58 no hay base para comparar.</li></ul>"
+   },
+   {
+    "titulo": "Qué no dice / límites",
+    "html": "<ul><li>Solo se conoce el puerto anterior y el siguiente a Buenos Aires: no el recorrido completo ni las escalas intermedias.</li><li>Son recaladas programadas, no realizadas.</li><li>Ningún buque tiene las tres bases en la misma temporada: Madryn llega hasta 2024-25 y Ushuaia solo tiene 2026-27.</li><li>Que el mismo buque esté en dos puertos en fechas cercanas no prueba que sea el mismo viaje.</li></ul>"
+   },
+   {
+    "titulo": "Fuentes",
+    "html": "<ul><li>Administración General de Puertos y Agencia Nacional de Puertos y Navegación (ANPYN)</li><li>Administración Portuaria Puerto Madryn</li><li>Instituto Fueguino de Turismo</li><li>Cruce entre bases: elaboración propia</li></ul>"
+   }
+  ]
+ }
+}

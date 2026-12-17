@@ -1,0 +1,691 @@
+{
+ "fuentes": {
+  "fitb2025": {
+   "nombre": "Falkland Islands Tourist Board"
+  },
+  "fitb2024": {
+   "nombre": "Falkland Islands Tourist Board"
+  },
+  "fitb2023": {
+   "nombre": "Falkland Islands Tourist Board"
+  },
+  "gsgssi2425": {
+   "nombre": "Government of South Georgia & the South Sandwich Islands"
+  }
+ },
+ "malvinas_pasajeros_serie": {
+  "fuente": "fitb2025",
+  "definicion": "Pasajeros de cruceros que llegan a las islas por temporada (visitantes de día: no pernoctan en tierra). Incluye buques grandes y de expedición.",
+  "datos": [
+   [
+    "1996-97",
+    7008
+   ],
+   [
+    "1997-98",
+    19523
+   ],
+   [
+    "1998-99",
+    19638
+   ],
+   [
+    "1999-00",
+    22370
+   ],
+   [
+    "2000-01",
+    22125
+   ],
+   [
+    "2001-02",
+    27230
+   ],
+   [
+    "2002-03",
+    27461
+   ],
+   [
+    "2003-04",
+    34691
+   ],
+   [
+    "2004-05",
+    37880
+   ],
+   [
+    "2005-06",
+    45229
+   ],
+   [
+    "2006-07",
+    51282
+   ],
+   [
+    "2007-08",
+    62203
+   ],
+   [
+    "2008-09",
+    62485
+   ],
+   [
+    "2009-10",
+    48420
+   ],
+   [
+    "2010-11",
+    40542
+   ],
+   [
+    "2011-12",
+    35159
+   ],
+   [
+    "2012-13",
+    29553
+   ],
+   [
+    "2013-14",
+    39543
+   ],
+   [
+    "2014-15",
+    43437
+   ],
+   [
+    "2015-16",
+    56476
+   ],
+   [
+    "2016-17",
+    55633
+   ],
+   [
+    "2017-18",
+    57496
+   ],
+   [
+    "2018-19",
+    62505
+   ],
+   [
+    "2019-20",
+    72836
+   ],
+   [
+    "2020-21",
+    0
+   ],
+   [
+    "2021-22",
+    3155
+   ],
+   [
+    "2022-23",
+    59936
+   ],
+   [
+    "2023-24",
+    73191
+   ],
+   [
+    "2024-25",
+    71278
+   ],
+   [
+    "2025-26",
+    65197
+   ]
+  ],
+  "control": "Las temporadas 2019-20 a 2024-25 coinciden en publicaciones de distintos años."
+ },
+ "malvinas_buques_y_expedicion": {
+  "definicion": "Buques de expedición: menos de 500 pasajeros. Cruceros grandes: 500 pasajeros o más (definición de la fuente).",
+  "datos": [
+   {
+    "temporada": "2023-24",
+    "llegadas_buques": 144,
+    "buques_fuera_de_puerto_argentino": 115,
+    "pasajeros_expedicion": 16547,
+    "parte_expedicion": 22.6,
+    "fuente": "fitb2023"
+   },
+   {
+    "temporada": "2024-25",
+    "llegadas_buques": 136,
+    "buques_fuera_de_puerto_argentino": 103,
+    "pasajeros_expedicion": 16148,
+    "parte_expedicion": 22.7,
+    "fuente": "fitb2024"
+   },
+   {
+    "temporada": "2025-26",
+    "llegadas_buques": 129,
+    "buques_fuera_de_puerto_argentino": 80,
+    "pasajeros_expedicion": 16281,
+    "parte_expedicion": 25.0,
+    "fuente": "fitb2025",
+    "nota": "La fuente informa que se cancelaron 18 buques programados, unos 9.000 pasajeros menos."
+   }
+  ]
+ },
+ "malvinas_nacionalidad": {
+  "definicion": "Nacionalidad de los pasajeros de cruceros que llegan a las islas.",
+  "temporadas": [
+   {
+    "temporada": "2025-26",
+    "fuente": "fitb2025",
+    "unidad": "pasajeros",
+    "datos": [
+     [
+      "Estados Unidos",
+      27403
+     ],
+     [
+      "Reino Unido",
+      9734
+     ],
+     [
+      "Canadá",
+      5184
+     ],
+     [
+      "Australia",
+      3776
+     ],
+     [
+      "Alemania",
+      3227
+     ],
+     [
+      "China",
+      2522
+     ],
+     [
+      "México",
+      1892
+     ],
+     [
+      "Argentina",
+      1150
+     ],
+     [
+      "Francia",
+      976
+     ],
+     [
+      "Países Bajos",
+      789
+     ],
+     [
+      "Otros",
+      8544
+     ]
+    ]
+   },
+   {
+    "temporada": "2024-25",
+    "fuente": "fitb2024",
+    "unidad": "pasajeros",
+    "datos": [
+     [
+      "Estados Unidos",
+      30477
+     ],
+     [
+      "Reino Unido",
+      6372
+     ],
+     [
+      "Canadá",
+      6154
+     ],
+     [
+      "Alemania",
+      3803
+     ],
+     [
+      "Australia",
+      3791
+     ],
+     [
+      "Argentina",
+      3061
+     ],
+     [
+      "China",
+      2712
+     ],
+     [
+      "México",
+      1990
+     ],
+     [
+      "Brasil",
+      1742
+     ],
+     [
+      "Suiza",
+      970
+     ],
+     [
+      "Otros",
+      10206
+     ]
+    ]
+   },
+   {
+    "temporada": "2023-24",
+    "fuente": "fitb2023",
+    "unidad": "porcentaje",
+    "nota": "Para esta temporada la fuente solo publica porcentajes redondeados, sin cantidad de pasajeros.",
+    "datos": [
+     [
+      "Estados Unidos",
+      44
+     ],
+     [
+      "Canadá",
+      9
+     ],
+     [
+      "Reino Unido",
+      8
+     ],
+     [
+      "Alemania",
+      5
+     ],
+     [
+      "Australia",
+      5
+     ],
+     [
+      "Argentina",
+      4
+     ],
+     [
+      "China",
+      3
+     ],
+     [
+      "Brasil",
+      3
+     ],
+     [
+      "Chile",
+      3
+     ],
+     [
+      "México",
+      2
+     ],
+     [
+      "Otros",
+      14
+     ]
+    ]
+   }
+  ]
+ },
+ "malvinas_gasto": {
+  "fuente": "fitb2025",
+  "moneda": "libras esterlinas",
+  "por_pasajero": {
+   "columnas": [
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+   ],
+   "filas": [
+    [
+     "Excursiones",
+     44.45,
+     59.19,
+     27.74,
+     40.7
+    ],
+    [
+     "Comida y bebida",
+     6.19,
+     11.16,
+     8.98,
+     9.14
+    ],
+    [
+     "Compras",
+     21.72,
+     23.14,
+     42.07,
+     26.62
+    ],
+    [
+     "Otros",
+     0.54,
+     2.21,
+     1.0,
+     0.44
+    ],
+    [
+     "Total",
+     72.9,
+     95.7,
+     79.8,
+     76.9
+    ]
+   ]
+  },
+  "total_temporada": {
+   "fuente": "fitb2025",
+   "datos": [
+    [
+     "2014-15",
+     2383388
+    ],
+    [
+     "2015-16",
+     2769018
+    ],
+    [
+     "2016-17",
+     3213918
+    ],
+    [
+     "2017-18",
+     3243349
+    ],
+    [
+     "2018-19",
+     4055949
+    ],
+    [
+     "2019-20",
+     4372345
+    ],
+    [
+     "2020-21",
+     0
+    ],
+    [
+     "2021-22",
+     102538
+    ],
+    [
+     "2022-23",
+     4369334
+    ],
+    [
+     "2023-24",
+     7292465
+    ],
+    [
+     "2024-25",
+     5467990
+    ],
+    [
+     "2025-26",
+     5013812
+    ]
+   ]
+  }
+ },
+ "malvinas_encuesta": {
+  "fuente": "fitb2025",
+  "horas_en_tierra_2025_26": {
+   "todos": 4.9,
+   "grandes": 5.2,
+   "expedicion": 4.7
+  },
+  "primera_visita_2025_26": 93.1,
+  "importancia_en_el_itinerario": {
+   "columnas": [
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+   ],
+   "filas": [
+    [
+     "Esencial",
+     13.8,
+     6.8,
+     3.2,
+     9.6
+    ],
+    [
+     "Muy importante",
+     56.6,
+     65.9,
+     46.5,
+     55.5
+    ],
+    [
+     "Bastante importante",
+     23.7,
+     22.1,
+     43.4,
+     27.2
+    ],
+    [
+     "Poco importante",
+     5.6,
+     4.9,
+     6.3,
+     6.7
+    ],
+    [
+     "Nada importante",
+     0.4,
+     0.3,
+     0.6,
+     1.0
+    ]
+   ]
+  }
+ },
+ "georgias": {
+  "fuente": "gsgssi2425",
+  "definicion": "Buques de expedición que visitan las Islas Georgias del Sur, por temporada. No hubo visitas de cruceros de 500 pasajeros o más en 2024-25.",
+  "serie": {
+   "columnas": [
+    "Temporada",
+    "Viajes",
+    "Pasajeros",
+    "Personal",
+    "Tripulación",
+    "Otros",
+    "Total de personas"
+   ],
+   "datos": [
+    [
+     "2011-12",
+     51,
+     5831,
+     578,
+     3569,
+     6,
+     9984
+    ],
+    [
+     "2012-13",
+     51,
+     5792,
+     612,
+     3552,
+     24,
+     9980
+    ],
+    [
+     "2013-14",
+     55,
+     7024,
+     667,
+     4080,
+     21,
+     11792
+    ],
+    [
+     "2014-15",
+     65,
+     8142,
+     827,
+     4837,
+     23,
+     13829
+    ],
+    [
+     "2015-16",
+     68,
+     8787,
+     915,
+     5549,
+     13,
+     15264
+    ],
+    [
+     "2016-17",
+     68,
+     8946,
+     890,
+     5459,
+     11,
+     15303
+    ],
+    [
+     "2017-18",
+     82,
+     10109,
+     1089,
+     6498,
+     24,
+     17720
+    ],
+    [
+     "2018-19",
+     78,
+     10337,
+     1110,
+     6550,
+     21,
+     18018
+    ],
+    [
+     "2019-20",
+     78,
+     12521,
+     1222,
+     8468,
+     33,
+     22244
+    ],
+    [
+     "2020-21",
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "2021-22",
+     49,
+     5374,
+     759,
+     5689,
+     7,
+     11829
+    ],
+    [
+     "2022-23",
+     103,
+     13721,
+     1690,
+     10771,
+     23,
+     26205
+    ],
+    [
+     "2023-24",
+     100,
+     14594,
+     1712,
+     11229,
+     30,
+     27565
+    ],
+    [
+     "2024-25",
+     110,
+     15816,
+     1812,
+     12300,
+     27,
+     29955
+    ]
+   ]
+  },
+  "diferencia": "La misma fuente informa en otra parte 15.853 pasajeros y 30.037 visitantes en 2024-25, porque suma 7 yates (8 visitas). La tabla de cruceros da 15.816 pasajeros y 29.955 personas. Se muestran las dos.",
+  "categorias_2024_25": [
+   [
+    "Hasta 199 pasajeros",
+    92,
+    11574
+   ],
+   [
+    "De 200 a 499 pasajeros",
+    18,
+    4242
+   ],
+   [
+    "500 pasajeros o más",
+    0,
+    0
+   ]
+  ],
+  "nacionalidad_top5": {
+   "columnas": [
+    "País",
+    "2024-25",
+    "2023-24",
+    "2022-23"
+   ],
+   "datos": [
+    [
+     "Estados Unidos",
+     4792,
+     4687,
+     4310
+    ],
+    [
+     "Australia",
+     2048,
+     1892,
+     1509
+    ],
+    [
+     "Reino Unido",
+     1572,
+     1515,
+     1644
+    ],
+    [
+     "Alemania",
+     1522,
+     1708,
+     2230
+    ],
+    [
+     "China",
+     1351,
+     1014,
+     null
+    ]
+   ],
+   "nota": "La fuente solo publica las 5 primeras nacionalidades. China no estaba entre las 5 primeras en 2022-23. Argentina no aparece."
+  },
+  "ushuaia": "La fuente menciona dos incidentes de buques que volvieron a Ushuaia después de visitar las islas. No da el puerto de salida de cada viaje."
+ }
+}

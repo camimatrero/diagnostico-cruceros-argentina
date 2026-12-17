@@ -1,0 +1,851 @@
+{
+ "columnas": [
+  "Buque",
+  "Línea (clasificación propia)",
+  "Grupo",
+  "Bandera (última registrada en Madryn)"
+ ],
+ "filas": 120,
+ "datos": [
+  {
+   "Buque": "AIDAMAR",
+   "Línea (clasificación propia)": "AIDA Cruises",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "ITALIA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "AIDASOL",
+   "Línea (clasificación propia)": "AIDA Cruises",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "ITALIA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "AMADEA",
+   "Línea (clasificación propia)": "Phoenix Reisen",
+   "Grupo": "Phoenix Reisen GmbH",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "AMERA",
+   "Línea (clasificación propia)": "Phoenix Reisen",
+   "Grupo": "Phoenix Reisen GmbH",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "ARTANIA",
+   "Línea (clasificación propia)": "Phoenix Reisen",
+   "Grupo": "Phoenix Reisen GmbH",
+   "Bandera (última registrada en Madryn)": "BERMUDAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "AZAMARA JOURNEY",
+   "Línea (clasificación propia)": "Azamara",
+   "Grupo": "Sycamore Partners",
+   "Bandera (última registrada en Madryn)": "MALTA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "AZAMARA PURSUIT",
+   "Línea (clasificación propia)": "Azamara",
+   "Grupo": "Sycamore Partners",
+   "Bandera (última registrada en Madryn)": "MALTA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "AZAMARA QUEST",
+   "Línea (clasificación propia)": "Azamara",
+   "Grupo": "Sycamore Partners",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "BARK EUROPA",
+   "Línea (clasificación propia)": "Rederij Bark Europa",
+   "Grupo": "Rederij Bark EUROPA B.V.",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "BOLETTE",
+   "Línea (clasificación propia)": "Sin clasificar",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "BOREALIS",
+   "Línea (clasificación propia)": "Fred. Olsen",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "CARNIVAL FIRENZE",
+   "Línea (clasificación propia)": "Carnival Cruise Line",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "CELEBRITY ECLIPSE",
+   "Línea (clasificación propia)": "Celebrity Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "MALTA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "CELEBRITY EQUINOX",
+   "Línea (clasificación propia)": "Celebrity Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "MALTA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "CELEBRITY INFINITY",
+   "Línea (clasificación propia)": "Celebrity Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "MALTA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "COSTA DELIZIOSA",
+   "Línea (clasificación propia)": "Costa Cruceros",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "ITALIA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "COSTA DIADEMA",
+   "Línea (clasificación propia)": "Costa Cruceros",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "COSTA FASCINOSA",
+   "Línea (clasificación propia)": "Costa Cruceros",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "COSTA FAVOLOSA",
+   "Línea (clasificación propia)": "Costa Cruceros",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "COSTA SERENA",
+   "Línea (clasificación propia)": "Costa Cruceros",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "CRYSTAL SERENITY",
+   "Línea (clasificación propia)": "Crystal",
+   "Grupo": "A&K Travel Group Ltd",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "DISCOVERER",
+   "Línea (clasificación propia)": "Polar Latitudes",
+   "Grupo": "Polar Latitudes Expeditions (fusión con Albatros Expeditions; marca única desde 2026) — grupo NECT (Nordic Expedition Cruise and Travel)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "DOUGLAS MAWSON",
+   "Línea (clasificación propia)": "Aurora Expeditions",
+   "Grupo": "Aurora Expeditions",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "EUROPA",
+   "Línea (clasificación propia)": "Hapag-Lloyd Cruises",
+   "Grupo": "TUI Cruises (JV 50/50 TUI AG – Royal Caribbean)",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "EUROPA (VELERO)",
+   "Línea (clasificación propia)": "Hapag-Lloyd Cruises",
+   "Grupo": "TUI Cruises (JV 50/50 TUI AG – Royal Caribbean)",
+   "Bandera (última registrada en Madryn)": "PAISES BAJOS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "EUROPA 2",
+   "Línea (clasificación propia)": "Hapag-Lloyd Cruises",
+   "Grupo": "TUI Cruises (JV 50/50 TUI AG – Royal Caribbean)",
+   "Bandera (última registrada en Madryn)": "MALTA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "EUROPA II",
+   "Línea (clasificación propia)": "Hapag-Lloyd Cruises",
+   "Grupo": "TUI Cruises (JV 50/50 TUI AG – Royal Caribbean)",
+   "Bandera (última registrada en Madryn)": "MALTA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "EXPEDITION",
+   "Línea (clasificación propia)": "G Adventures",
+   "Grupo": "G Travel Community (holding creada en 2023: G Adventures, G Touring, TruTravels y la ONG Planeterra)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "EXPLORIS ONE",
+   "Línea (clasificación propia)": "Exploris / Discoverer (por verificar)",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "FRAM",
+   "Línea (clasificación propia)": "HX (Hurtigruten Expeditions)",
+   "Grupo": "Hurtigruten Expeditions Holdings Ltd (HX)",
+   "Bandera (última registrada en Madryn)": "NORUEGA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "FRIDTJOF NANSEN",
+   "Línea (clasificación propia)": "HX (Hurtigruten Expeditions)",
+   "Grupo": "Hurtigruten Expeditions Holdings Ltd (HX)",
+   "Bandera (última registrada en Madryn)": "NORUEGA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "GREG MORTIMER",
+   "Línea (clasificación propia)": "Aurora Expeditions",
+   "Grupo": "Aurora Expeditions",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "HAMBURG",
+   "Línea (clasificación propia)": "Plantours",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "HANSEATIC INSPIRATION",
+   "Línea (clasificación propia)": "Hapag-Lloyd Cruises",
+   "Grupo": "TUI Cruises (JV 50/50 TUI AG – Royal Caribbean)",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "HANSEATIC SPIRIT",
+   "Línea (clasificación propia)": "Hapag-Lloyd Cruises",
+   "Grupo": "TUI Cruises (JV 50/50 TUI AG – Royal Caribbean)",
+   "Bandera (última registrada en Madryn)": "MALTA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "HEBRIDEAN SKY",
+   "Línea (clasificación propia)": "Hebridean Sky (operador por verificar)",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "HONDIUS",
+   "Línea (clasificación propia)": "Oceanwide Expeditions",
+   "Grupo": "Oceanwide Expeditions",
+   "Bandera (última registrada en Madryn)": "PAISES BAJOS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "INSIGNIA",
+   "Línea (clasificación propia)": "Oceania Cruises",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Bandera (última registrada en Madryn)": "ISLAS MARSHALL",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "ISLAND SKY",
+   "Línea (clasificación propia)": "Noble Caledonia",
+   "Grupo": "Noble Caledonia Ltd",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "L'AUSTRAL",
+   "Línea (clasificación propia)": "Ponant",
+   "Grupo": "Ponant Explorations Group (Artémis)",
+   "Bandera (última registrada en Madryn)": "FRANCIA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "LA DATCHA",
+   "Línea (clasificación propia)": "La Datcha (yate)",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "LE BOREAL",
+   "Línea (clasificación propia)": "Ponant",
+   "Grupo": "Ponant Explorations Group (Artémis)",
+   "Bandera (última registrada en Madryn)": "FRANCIA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "LE LYRIAL",
+   "Línea (clasificación propia)": "Ponant",
+   "Grupo": "Ponant Explorations Group (Artémis)",
+   "Bandera (última registrada en Madryn)": "FRANCIA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MAGELLAN DISCOVERER",
+   "Línea (clasificación propia)": "Antarctica21",
+   "Grupo": "Antarctica21",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MAGELLAN EXPLORER",
+   "Línea (clasificación propia)": "Antarctica21",
+   "Grupo": "Antarctica21",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MAJESTIC PRINCESS",
+   "Línea (clasificación propia)": "Princess Cruises",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "BERMUDAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MARINA",
+   "Línea (clasificación propia)": "Oceania Cruises",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Bandera (última registrada en Madryn)": "ISLAS MARSHALL",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MINERVA",
+   "Línea (clasificación propia)": "Swan Hellenic",
+   "Grupo": "Swan Hellenic (Capstans Ltd, Valbridge Ltd, Diamant Ltd)",
+   "Bandera (última registrada en Madryn)": "MALTA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC ARMONIA",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC FANTASIA",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC LIRICA",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC MAGNIFICA",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "PANAMA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC MUSICA",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC ORCHESTRA",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC POESIA",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC PREZIOSA",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC SEAVIEW",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "MSC SPLENDIDA",
+   "Línea (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "NAT. GEO. EXPLORER",
+   "Línea (clasificación propia)": "Lindblad Expeditions",
+   "Grupo": "Lindblad Expeditions Holdings, Inc. (Nasdaq: LIND)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "NAT. GEO. ORION",
+   "Línea (clasificación propia)": "Lindblad Expeditions",
+   "Grupo": "Lindblad Expeditions Holdings, Inc. (Nasdaq: LIND)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "NAT. GEO. RESOLUTION",
+   "Línea (clasificación propia)": "Lindblad Expeditions",
+   "Grupo": "Lindblad Expeditions Holdings, Inc. (Nasdaq: LIND)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "NATIONAL GEOGRAPHIC ENDURANCE",
+   "Línea (clasificación propia)": "Lindblad Expeditions",
+   "Grupo": "Lindblad Expeditions Holdings, Inc. (Nasdaq: LIND)",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "NORWEGIAN STAR",
+   "Línea (clasificación propia)": "Norwegian Cruise Line",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "NORWEGIAN SUN",
+   "Línea (clasificación propia)": "Norwegian Cruise Line",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "OCEAN ALBATROS",
+   "Línea (clasificación propia)": "Polar Latitudes",
+   "Grupo": "Polar Latitudes Expeditions (fusión con Albatros Expeditions; marca única desde 2026) — grupo NECT (Nordic Expedition Cruise and Travel)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "OCEAN ENDEAVOUR",
+   "Línea (clasificación propia)": "Oceanwide Expeditions",
+   "Grupo": "Oceanwide Expeditions",
+   "Bandera (última registrada en Madryn)": "PORTUGAL",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "OCEAN EXPLORER",
+   "Línea (clasificación propia)": "Quark Expeditions",
+   "Grupo": "Travelopia Group Holdings Ltd",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "OCEAN NOVA",
+   "Línea (clasificación propia)": "Polar Latitudes",
+   "Grupo": "Polar Latitudes Expeditions (fusión con Albatros Expeditions; marca única desde 2026) — grupo NECT (Nordic Expedition Cruise and Travel)",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "OCEAN VICTORY",
+   "Línea (clasificación propia)": "Polar Latitudes",
+   "Grupo": "Polar Latitudes Expeditions (fusión con Albatros Expeditions; marca única desde 2026) — grupo NECT (Nordic Expedition Cruise and Travel)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "OCTOPUS (YATE)",
+   "Línea (clasificación propia)": "Big Blue Expeditions",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "OOSTERDAM",
+   "Línea (clasificación propia)": "Holland America Line",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "PAISES BAJOS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "ORTELIUS",
+   "Línea (clasificación propia)": "Oceanwide Expeditions",
+   "Grupo": "Oceanwide Expeditions",
+   "Bandera (última registrada en Madryn)": "PAISES BAJOS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "PACIFIC WORLD",
+   "Línea (clasificación propia)": "Peace Boat",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "PLANCIUS",
+   "Línea (clasificación propia)": "Oceanwide Expeditions",
+   "Grupo": "Oceanwide Expeditions",
+   "Bandera (última registrada en Madryn)": "PAISES BAJOS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "QUEEN ANNE",
+   "Línea (clasificación propia)": "Cunard",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "QUEEN VICTORIA",
+   "Línea (clasificación propia)": "Cunard",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "BERMUDAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "ROALD AMUNDSEN",
+   "Línea (clasificación propia)": "HX (Hurtigruten Expeditions)",
+   "Grupo": "Hurtigruten Expeditions Holdings Ltd (HX)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SAPPHIRE PRINCESS",
+   "Línea (clasificación propia)": "Princess Cruises",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "BERMUDAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SCENIC ECLIPSE",
+   "Línea (clasificación propia)": "Scenic",
+   "Grupo": "Scenic Group",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SCENIC ECLIPSE II",
+   "Línea (clasificación propia)": "Scenic",
+   "Grupo": "Scenic Group",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SEA SPIRIT",
+   "Línea (clasificación propia)": "Poseidon Expeditions",
+   "Grupo": "Poseidon Expeditions (Poseidon Arctic Voyages)",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SEABOURN ODYSSEY",
+   "Línea (clasificación propia)": "Seabourn",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SEABOURN PURSUIT",
+   "Línea (clasificación propia)": "Seabourn",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SEABOURN QUEST",
+   "Línea (clasificación propia)": "Seabourn",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SEABOURN VENTURE",
+   "Línea (clasificación propia)": "Seabourn",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SEAVENTURE",
+   "Línea (clasificación propia)": "SixtySix Expeditions",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "CHIPRE",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SERENADE OF THE SEAS",
+   "Línea (clasificación propia)": "Royal Caribbean International",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SEVEN SEAS MARINER",
+   "Línea (clasificación propia)": "Regent Seven Seas Cruises",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SEVEN SEAS SPLENDOR",
+   "Línea (clasificación propia)": "Regent Seven Seas Cruises",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Bandera (última registrada en Madryn)": "ISLAS MARSHALL",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SEVEN SEAS VOYAGER",
+   "Línea (clasificación propia)": "Regent Seven Seas Cruises",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SH DIANA",
+   "Línea (clasificación propia)": "Swan Hellenic",
+   "Grupo": "Swan Hellenic (Capstans Ltd, Valbridge Ltd, Diamant Ltd)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SH MINERVA",
+   "Línea (clasificación propia)": "Swan Hellenic",
+   "Grupo": "Swan Hellenic (Capstans Ltd, Valbridge Ltd, Diamant Ltd)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SH VEGA",
+   "Línea (clasificación propia)": "Swan Hellenic",
+   "Grupo": "Swan Hellenic (Capstans Ltd, Valbridge Ltd, Diamant Ltd)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SILVER CLOUD",
+   "Línea (clasificación propia)": "Silversea Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SILVER ENDEAVOUR",
+   "Línea (clasificación propia)": "Silversea Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SILVER NOVA",
+   "Línea (clasificación propia)": "Silversea Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SILVER RAY",
+   "Línea (clasificación propia)": "Silversea Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SILVER WHISPER",
+   "Línea (clasificación propia)": "Silversea Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SILVER WIND",
+   "Línea (clasificación propia)": "Silversea Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SPIRIT OF ADVENTURE",
+   "Línea (clasificación propia)": "Saga",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "ST HELENA",
+   "Línea (clasificación propia)": "Expedition Experience",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "STELLA AUSTRALIS",
+   "Línea (clasificación propia)": "Australis",
+   "Grupo": "Australis S.A. Holding",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "SYLVIA EARLE",
+   "Línea (clasificación propia)": "Aurora Expeditions",
+   "Grupo": "Aurora Expeditions",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "THE WORLD",
+   "Línea (clasificación propia)": "The World (residencial)",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "ULTRAMARINE",
+   "Línea (clasificación propia)": "Quark Expeditions",
+   "Grupo": "Travelopia Group Holdings Ltd",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "USHUAIA",
+   "Línea (clasificación propia)": "Antarpply Expeditions",
+   "Grupo": "Antarpply Expeditions (grupo accionista no identificado)",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "VASCO DA GAMA",
+   "Línea (clasificación propia)": "Nicko Cruises",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "VENTUS AUSTRALIS",
+   "Línea (clasificación propia)": "Australis",
+   "Grupo": "Australis S.A. Holding",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "VESTLAND ADVENTURER",
+   "Línea (clasificación propia)": "Terra Nova Expeditions",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "VIKING JUPITER",
+   "Línea (clasificación propia)": "Viking",
+   "Grupo": "Viking Holdings Ltd",
+   "Bandera (última registrada en Madryn)": "NORUEGA",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "VIKING OCTANTIS",
+   "Línea (clasificación propia)": "Viking",
+   "Grupo": "Viking Holdings Ltd",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "VIKING POLARIS",
+   "Línea (clasificación propia)": "Viking",
+   "Grupo": "Viking Holdings Ltd",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "VILLA VIE ODYSSEY",
+   "Línea (clasificación propia)": "Villa Vie Residences",
+   "Grupo": "Por verificar",
+   "Bandera (última registrada en Madryn)": "BAHAMAS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "VISTA",
+   "Línea (clasificación propia)": "Oceania Cruises",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Bandera (última registrada en Madryn)": "s/d (no recaló en Madryn en la base)",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "VOLENDAM",
+   "Línea (clasificación propia)": "Holland America Line",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "PAISES BAJOS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "WORLD EXPLORER",
+   "Línea (clasificación propia)": "Atlas Ocean Voyages",
+   "Grupo": "Mystic Invest Holding",
+   "Bandera (última registrada en Madryn)": "PORTUGAL",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "WORLD NAVIGATOR",
+   "Línea (clasificación propia)": "Atlas Ocean Voyages",
+   "Grupo": "Mystic Invest Holding",
+   "Bandera (última registrada en Madryn)": "PORTUGAL",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "WORLD TRAVELLER",
+   "Línea (clasificación propia)": "Atlas Ocean Voyages",
+   "Grupo": "Mystic Invest Holding",
+   "Bandera (última registrada en Madryn)": "PORTUGAL",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "WORLD VOYAGER",
+   "Línea (clasificación propia)": "Quark Expeditions",
+   "Grupo": "Travelopia Group Holdings Ltd",
+   "Bandera (última registrada en Madryn)": "PORTUGAL",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  },
+  {
+   "Buque": "ZAANDAM",
+   "Línea (clasificación propia)": "Holland America Line",
+   "Grupo": "Carnival Corporation & plc",
+   "Bandera (última registrada en Madryn)": "PAISES BAJOS",
+   "_tipo_dato": "Mixto: Madryn real; Buenos Aires y Ushuaia programado"
+  }
+ ]
+}

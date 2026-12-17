@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noai, noimageai">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapas · Diagnóstico Cruceros en Argentina</title>
+<meta name="description" content="Mapas de cruceros y transbordadores: pasajeros por puerto, rutas, procedencia de los cruceristas, origen del capital de las navieras y red patagónica.">
+<link rel="stylesheet" href="../css/estilo.css">
+<style>
+/* Mismos colores y tipografía que el resto del sitio (css/estilo.css). */
+:root{
+  --bg:#f6f9fa; --card:#ffffff; --ink:#1B1F33; --muted:#4a5068; --line:#d5dbe3;
+  --turq:#006B7D; --turq-d:#00525f; --turq-l:#5CCBD6; --fuc:#D6006E; --fuc-l:#F4A6CB;
+  --sea:#e3f0f4; --land:#f9fbfb; --land-line:#b9c9d0; --nodata:#eef2f3; --halo:#ffffff;
+  --head:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; --body:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 var(--body);}
+.wrap{max-width:1280px;margin:0 auto;padding:20px 20px 40px}
+.sub{margin:0 0 16px;color:var(--muted);max-width:75ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.tab{font:600 15px var(--body);padding:9px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer}
+.tab:hover{border-color:var(--turq)}
+.tab[aria-selected="true"]{background:var(--turq);border-color:var(--turq);color:#fff}
+.tab:focus-visible,.seg button:focus-visible,.zoom button:focus-visible{outline:3px solid var(--fuc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:16px;align-items:start}
+@media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.mapcard{padding:12px;position:relative}
+.maphead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 8px}
+.maphead h2{font:700 19px/1.2 var(--head);margin:0;text-wrap:balance}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:600 14px var(--body);padding:6px 11px;border:0;background:var(--card);color:var(--ink);cursor:pointer;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--fuc);color:#fff}
+svg{display:block;width:100%;height:auto;background:var(--sea);border-radius:8px;touch-action:pan-y}
+.land{fill:var(--land);stroke:var(--land-line);stroke-width:.6;vector-effect:non-scaling-stroke}
+.lbl{font:600 12px var(--body);fill:var(--muted);paint-order:stroke;stroke:var(--halo);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.lbl.big{font-size:14px;fill:var(--ink);font-weight:700}
+.lbl.geo{font-size:12px;letter-spacing:.1em;fill:var(--muted);opacity:.8;font-weight:500}
+.mk{cursor:pointer}
+.mk circle.main{fill:var(--turq);fill-opacity:.82;stroke:var(--turq-d);stroke-width:1.5}
+.mk circle.ring{fill:none;stroke:var(--fuc);stroke-width:2.5;stroke-dasharray:5 4}
+.flow{fill:none;stroke:var(--turq);stroke-opacity:.8;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:9 7;animation:fl 1.4s linear infinite}
+.flow.out{stroke:var(--fuc)}
+@keyframes fl{to{stroke-dashoffset:-32}}
+.zoom{position:absolute;right:22px;top:58px;display:flex;flex-direction:column;gap:4px}
+.zoom button{width:34px;height:34px;font:700 18px var(--body);border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 2px 0;font-size:14px;color:var(--muted);align-items:center}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:5px;vertical-align:-2px;border:1px solid var(--land-line)}
+.grad{display:inline-block;width:150px;height:12px;border-radius:3px;vertical-align:-2px;margin:0 6px;border:1px solid var(--land-line)}
+.side{padding:16px 18px}
+.side h3{font:700 16px var(--head);margin:16px 0 6px;color:var(--turq-d)}
+.side h3:first-child{margin-top:0}
+.side p{margin:0 0 8px}
+.how{color:var(--ink)}
+.note{font-size:14px;color:var(--muted);border-left:3px solid var(--fuc);padding-left:10px;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:5px 7px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600}
+.tw{overflow-x:auto}
+td.hot{background:color-mix(in srgb,var(--turq) 30%,transparent);font-weight:600}
+.bar{display:flex;align-items:center;gap:8px;margin:3px 0;font-size:14px}
+.bar .n{width:46%;flex:none}
+.bar .b{height:12px;border-radius:3px;background:var(--turq)}
+.bar .v{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar.warn .b{background:var(--fuc)}
+.src{font-size:13.5px;color:var(--muted)}
+.src a{color:var(--turq-d)}
+.tip{position:fixed;z-index:9;pointer-events:none;background:var(--card);color:var(--ink);border:1px solid var(--turq);border-radius:8px;padding:8px 11px;font-size:14px;max-width:290px;box-shadow:0 4px 18px rgba(0,0,0,.18);display:none}
+.tip b{font-family:var(--head)}
+.foot{margin-top:18px;font-size:13.5px;color:var(--muted)}
+.analisis{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--fuc);border-radius:10px;padding:10px 16px;margin:0 0 14px}
+.analisis summary{cursor:pointer;font:700 17px var(--head);color:var(--turq-d)}
+.analisis-grilla{display:grid;gap:4px 22px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:6px}
+.analisis-parte h3{font:700 14px var(--body);margin:10px 0 4px;color:var(--fuc);text-transform:uppercase;letter-spacing:.03em}
+.analisis-parte p,.analisis-parte li{font-size:15px;margin:4px 0}
+.analisis-parte ul{padding-left:18px;margin:4px 0}
+.analisis-parte a{color:var(--turq-d)}
+</style>
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="envoltura">
+    <p class="sitio-nombre"><a href="../index.html">Diagnóstico Cruceros en Argentina</a></p>
+    <nav class="menu" aria-label="Secciones">
+      <a href="../index.html" class="inicio">Inicio</a>
+      <a href="../cruces.html">Cruces y gráficos</a>
+      <a href="../rutas.html">Rutas e itinerarios</a>
+      <a href="../indicadores.html">Indicadores económicos</a>
+      <a href="../malvinas.html">Malvinas</a>
+      <a href="../normativa.html">Normativa</a>
+      <a href="index.html" aria-current="page">Mapas</a>
+    </nav>
+    <h1>Mapas</h1>
+    <p class="bajada">Seis mapas sobre cruceros y transbordadores. Cada dato dice de qué organismo viene y si es real, programado, proyectado o declarado por empresa. Pasá el cursor sobre un punto, una línea o un país para ver las cifras.</p>
+  </div>
+</header>
+<main id="principal" class="wrap">
+<section id="analisis" data-pagina="mapas" data-base="../data/" aria-label="Análisis"></section>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="grid">
+  <div class="card mapcard">
+    <div class="maphead"><h2 id="mtitle"></h2><div class="seg" id="ctrl" role="group"></div></div>
+    <div class="zoom"><button id="zin" aria-label="Acercar">+</button><button id="zout" aria-label="Alejar">−</button><button id="zrs" aria-label="Restablecer vista" title="Restablecer">↺</button></div>
+    <svg id="svg" role="img" aria-label="Mapa"></svg>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="card side" id="side"></div>
+</div>
+</main>
+<div class="tip" id="tip"></div>
+<script src="d3.min.js"></script>
+<script>
+"use strict";
+/* ---------- datos ---------- */
+const L={
+ BA:{n:"Buenos Aires",ll:[-58.37,-34.60]}, MAD:{n:"Puerto Madryn",ll:[-65.04,-42.77]}, USH:{n:"Ushuaia",ll:[-68.30,-54.81]},
+ MVD:{n:"Montevideo",ll:[-56.19,-34.90]}, COL:{n:"Colonia",ll:[-57.84,-34.47]}
+};
+const CLIA={BA:[227553,253813],MAD:[45236,61291],USH:[218655,196306]};
+const es=d3.formatLocale({decimal:",",thousands:".",grouping:[3],currency:["$",""]});
+const f0=es.format(",.0f"), f1=es.format(",.1f");
+const pc=v=>f1(v)+"%";
+const S={
+ clia:"Cruise Lines International Association (CLIA)",
+ agp:"Administración General de Puertos y Agencia Nacional de Puertos y Navegación (ANPYN)",
+ appm:"Administración Portuaria Puerto Madryn",
+ inf:"Instituto Fueguino de Turismo",
+ anp:"Administración Nacional de Puertos (Uruguay)",
+ sec:"Comisión de Bolsa y Valores de Estados Unidos (SEC)"
+};
+/* matriz origen-destino (465 escalas programadas en Buenos Aires, 2023/24 a 2026/27) */
+const REG=["Uruguay","Brasil","Puerto Madryn","Ushuaia","Malvinas / Atlántico Sur","Chile","Otros (fuera de la región)"];
+const OD=[[161,102,17,13,5,9,3],[96,1,1,1,0,0,0],[13,1,0,0,0,0,6],[16,0,0,0,0,0,6],[6,1,0,0,0,0,0],[0,0,0,0,0,0,0],[2,0,2,3,0,0,0]];
+const REGLL=[[-56.19,-34.90],[-46.33,-23.96],L.MAD.ll,L.USH.ll,[-57.85,-51.69],[-70.91,-53.16],[-39.5,-41.0]];
+const REGNOTE=["Montevideo (referencial: la región incluye otros puertos uruguayos)","Santos (referencial: la región incluye varios puertos brasileños)","Puerto Madryn","Ushuaia","Puerto Argentino","Punta Arenas (referencial)","Fuera del mapa (posición simbólica)"];
+/* procedencia de cruceristas de Ushuaia */
+const PROC={
+ "2025/26":{tot:145477,rows:[["840","Estados Unidos",60816],["156","China",11722],["826","Reino Unido",11632],["036","Australia",9599],["124","Canadá",8504],["276","Alemania",7279],["250","Francia",3166],["484","México",2366],["032","Argentina",1982],["643","Rusia",1853]],note:"Se muestran los 10 países que publica la fuente. El resto (26.558 cruceristas) no tiene desglose: es un cálculo propio (total publicado menos los países informados).".replace(/,/g,".")},
+ "2024/25":{tot:157082,rows:[["840","Estados Unidos",64007],["826","Reino Unido",11521],["276","Alemania",11276],["156","China",11212],["124","Canadá",9521],["036","Australia",9484],["250","Francia",5207],["032","Argentina",4345],["076","Brasil",2675],["484","México",2609],["643","Rusia",1210]],note:"Se muestran los 11 países que publica la fuente. El resto (24.015 cruceristas) no tiene desglose: es un cálculo propio (total publicado menos los países informados).".replace(/,/g,".")},
+ "2023/24":{tot:173211,rows:[["840","Estados Unidos",74505],["826","Reino Unido",12122],["124","Canadá",11922],["276","Alemania",11085],["156","China",9501],["036","Australia",9202],["032","Argentina",4618],["484","México",4419],["250","Francia",3914],["076","Brasil",3878]],note:"Se muestran los 10 países que publica la fuente. El resto (28.045 cruceristas) no tiene desglose: es un cálculo propio (total publicado menos los países informados).".replace(/,/g,".")},
+ "2022/23":{tot:143182,rows:[["840","Estados Unidos",71287],["826","Reino Unido",10854],["276","Alemania",9712],["124","Canadá",9407],["036","Australia",7115],["032","Argentina",3641],["152","Chile",2725],["484","México",2653],["756","Suiza",1978],["076","Brasil",1693]],note:"Se muestran los 10 países que publica la fuente. El resto (22.117 cruceristas) no tiene desglose: es un cálculo propio (total publicado menos los países informados).".replace(/,/g,".")},
+};
+/* origen del capital: columnas BA 23/24, 24/25, 25/26, 26/27, Madryn 22/23-24/25, Ushuaia 26/27 arribos, Ushuaia 26/27 antárticos */
+const CAPCOLS=["Buenos Aires 2023/24","Buenos Aires 2024/25","Buenos Aires 2025/26","Buenos Aires 2026/27","Puerto Madryn 2022/23 a 2024/25","Ushuaia 2026/27 (todos los arribos)","Ushuaia 2026/27 (arribos antárticos)"];
+const CAPUNIT=["escalas programadas","escalas programadas","escalas programadas","escalas programadas","escalas realizadas (datos reales)","arribos programados","arribos antárticos programados"];
+const CAPTOT=[129,129,106,101,132,529,439];
+/* [nombre, países ISO numérico, valores, nota] */
+const CAP=[
+ ["Alemania (secundaria)",["276"],[2,2,1,1,4,2,0],"Propiedad inferida de fuentes de segunda mano."],
+ ["Australia",["036"],[0,2,2,2,0,44,44],""],
+ ["Canadá",["124"],[0,0,0,0,0,14,14],""],
+ ["Chile",["152"],[0,0,0,0,1,57,11],""],
+ ["Chipre",["196"],[0,1,1,0,0,35,35],""],
+ ["Estados Unidos (fondo de capital privado)",["840"],[5,1,1,1,5,39,39],""],
+ ["Francia",["250"],[3,4,4,4,4,30,30],""],
+ ["Noruega (fundador; domicilio en Bermudas, operación en Suiza)",["578"],[4,5,4,4,19,26,20],"Se clasifica por el país del fundador."],
+ ["Países Bajos (secundaria)",["528"],[0,0,0,0,5,34,34],"Propiedad inferida de fuentes de segunda mano."],
+ ["Portugal",["620"],[3,0,1,2,3,24,24],""],
+ ["Suiza e Italia (familia Aponte, secundaria)",["756","380"],[45,45,25,29,2,1,0],"Una sola categoría para ambos países: no se reparte entre ellos."]
+];
+const CAPNO=[ /* sin país en el mapa */
+ ["Empresa cotizada en bolsa, sin accionista de control",[62,63,57,53,73,78,50]],
+ ["Control compartido (Alemania y Estados Unidos)",[1,0,2,1,4,8,7]],
+ ["Fondos de inversión (país por verificar)",[1,1,4,1,3,28,28]],
+ ["Por verificar",[3,5,4,3,9,109,103]]
+];
+
+/* ---------- estado y utilidades ---------- */
+const svg=d3.select("#svg"), tip=document.getElementById("tip");
+let world,sud,gZoom,zoomB,curZoomK=1,cur="puertos";
+const state={puertos:"a",flujos:"hacia",rio:"2025",proc:"2025/26",cap:3,red:"hacia"};
+function showTip(ev,html){tip.innerHTML=html;tip.style.display="block";const w=tip.offsetWidth,h=tip.offsetHeight;let x=ev.clientX+14,y=ev.clientY+14;if(x+w>innerWidth-8)x=ev.clientX-w-14;if(y+h>innerHeight-8)y=ev.clientY-h-14;tip.style.left=Math.max(8,x)+"px";tip.style.top=Math.max(8,y)+"px"}
+function hideTip(){tip.style.display="none"}
+document.addEventListener("pointermove",e=>{const t=e.target.closest&&e.target.closest("[data-tip]");if(t&&svg.node().contains(t))showTip(e,t.getAttribute("data-tip"));else hideTip()});
+document.addEventListener("pointerdown",e=>{const t=e.target.closest&&e.target.closest("[data-tip]");if(t&&svg.node().contains(t))showTip(e,t.getAttribute("data-tip"))});
+svg.node().addEventListener("pointerleave",hideTip);
+const idp=d=>String(d.id).padStart(3,"0");
+function seg(opts,key,onchange){const c=document.getElementById("ctrl");c.innerHTML="";opts.forEach(([v,t])=>{const b=document.createElement("button");b.textContent=t;b.setAttribute("aria-pressed",state[key]===v);b.onclick=()=>{state[key]=v;onchange()};c.appendChild(b)})}
+function setZoom(minK,maxK,W,H){curZoomK=1;svg.node().__zoom=d3.zoomIdentity;zoomB=d3.zoom().scaleExtent([minK,maxK]).translateExtent([[-W*0.2,-H*0.2],[W*1.2,H*1.2]]).on("zoom",e=>{curZoomK=e.transform.k;gZoom.attr("transform",e.transform);gZoom.selectAll(".mk").each(function(){const p=this.__p;d3.select(this).attr("transform",`translate(${p[0]},${p[1]}) scale(${1/curZoomK})`)});gZoom.selectAll(".lblg").each(function(){const p=this.__p;d3.select(this).attr("transform",`translate(${p[0]},${p[1]}) scale(${1/curZoomK})`)})});svg.call(zoomB).on("dblclick.zoom",null)}
+document.getElementById("zin").onclick=()=>svg.transition().duration(250).call(zoomB.scaleBy,1.6);
+document.getElementById("zout").onclick=()=>svg.transition().duration(250).call(zoomB.scaleBy,1/1.6);
+document.getElementById("zrs").onclick=()=>svg.transition().duration(250).call(zoomB.transform,d3.zoomIdentity);
+function base(W,H,proj,feats,opts={}){svg.selectAll("*").remove();svg.attr("viewBox",`0 0 ${W} ${H}`);gZoom=svg.append("g");const path=d3.geoPath(proj);
+ const lg=gZoom.append("g");lg.selectAll("path").data(feats).join("path").attr("class","land").attr("d",path).attr("data-id",idp).attr("data-name",d=>d.properties.name).attr("fill",opts.fill||null).attr("data-tip",opts.tip||null);setZoom(1,opts.maxK||8,W,H);return {path,lg}}
+function marker(p,cls="mk"){const g=gZoom.append("g").attr("class",cls);g.node().__p=p;g.attr("transform",`translate(${p[0]},${p[1]}) scale(${1/curZoomK})`);return g}
+function place(p,text,dx=10,dy=4,big=false,anchor="start"){const g=gZoom.append("g").attr("class","lblg");g.node().__p=p;g.attr("transform",`translate(${p[0]},${p[1]}) scale(${1/curZoomK})`);g.append("text").attr("class","lbl"+(big?" big":"")).attr("x",dx).attr("y",dy).attr("text-anchor",anchor).text(text);return g}
+function side(html){document.getElementById("side").innerHTML=html}
+function legend(html){document.getElementById("legend").innerHTML=html}
+function barras(rows,fmt,warn){const mx=d3.max(rows,r=>r[1])||1;return rows.map(r=>`<div class="bar${warn&&warn(r)?" warn":""}"><span class="n">${r[0]}</span><span class="b" style="width:${r[1]/mx*40}%"></span><span class="v">${fmt(r)}</span></div>`).join("")}
+
+/* ---------- regional ---------- */
+const RW=700,RH=860;
+function regionalProj(){const box={type:"MultiPoint",coordinates:[[-76,-57.5],[-36,-20.5]]};return d3.geoMercator().fitExtent([[6,6],[RW-6,RH-6]],box)}
+function regional(){const proj=regionalProj();const b=base(RW,RH,proj,sud.features);
+ [["ARGENTINA",[-66,-39]],["CHILE",[-72.2,-37]],["URUGUAY",[-55.9,-32.7]],["BRASIL",[-50,-26]],["PARAGUAY",[-58.4,-23.5]],["BOLIVIA",[-64.5,-19.8]],["Océano Atlántico",[-47,-40]],["Océano Pacífico",[-76,-45]]].forEach(([t,ll])=>{const p=proj(ll);gZoom.append("text").attr("class","lbl geo").attr("x",p[0]).attr("y",p[1]).attr("text-anchor","middle").text(t)});
+ return proj}
+
+/* ---------- 1. puertos ---------- */
+function mapaPuertos(){
+ document.getElementById("mtitle").textContent="Pasajeros de cruceros por puerto";
+ seg([["a","2025/26 (informado)"],["b","2026/27 (proyectado)"],["ab","Ambas"]],"puertos",mapaPuertos);
+ const proj=regional();const k=state.puertos;const r=d3.scaleSqrt().domain([0,260000]).range([0,62]);
+ const idx=k==="b"?1:0,idx2=k==="ab"?1:null;
+ const info={BA:["Buenos Aires","Escalas programadas (no reales): 106 en 2025/26 y 101 en 2026/27. Fuente: Administración General de Puertos."],
+ MAD:["Puerto Madryn","Última temporada real publicada: 2024/25, con 41 escalas y 53.377 pasajeros (Administración Portuaria Puerto Madryn). La Cruise Lines International Association informa 37 escalas en 2025/26."],
+ USH:["Ushuaia","Instituto Fueguino de Turismo: 411 viajes antárticos y 98.314 pasajeros antárticos en 2025/26. La Cruise Lines International Association informa 516 escalas."]};
+ ["MAD","USH","BA"].forEach(key=>{const p=proj(L[key].ll);const g=marker(p);const v=CLIA[key];
+  g.attr("data-tip",`<b>${L[key].n}</b><br>2025/26 (informado): ${f0(v[0])} pasajeros<br>2026/27 (proyectado): ${f0(v[1])} pasajeros (${(v[1]/v[0]-1>=0?"+":"")+pc((v[1]/v[0]-1)*100)})<br><span style="color:var(--muted)">${info[key][1]}</span>`);
+  g.append("circle").attr("class","main").attr("r",r(v[idx]));
+  if(idx2!==null)g.append("circle").attr("class","ring").attr("r",r(v[idx2]));
+  g.append("circle").attr("r",3).attr("fill","var(--turq-d)");
+  place(p,L[key].n+" · "+f0(v[idx]),r(Math.max(v[idx],v[idx2??idx]))+8,4,true);});
+ legend(`<span><span class="sw" style="background:var(--turq)"></span>Círculo: ${k==="b"?"2026/27 (proyectado)":"2025/26 (informado)"}</span>${k==="ab"?`<span><span class="sw" style="background:none;border:2px dashed var(--fuc)"></span>Anillo: proyección 2026/27</span>`:""}<span>Superficie proporcional a los pasajeros</span>`);
+ side(`<h3>Qué muestra</h3><p class="how">El tamaño de cada círculo es la cantidad de pasajeros de cruceros que la Cruise Lines International Association informa para cada puerto argentino. Ushuaia y Buenos Aires tienen cifras parecidas y Puerto Madryn mucho menores, pero es el que más crece en la proyección.</p>
+ <p class="how">Total de los tres puertos: 491.444 pasajeros en 2025/26 y 511.410 proyectados para 2026/27 (+4,1%). Pasá el cursor sobre cada círculo para ver el dato de cada puerto.</p>
+ <p class="note">La Cruise Lines International Association informa 218.655 pasajeros en Ushuaia en 2025-26 y el Instituto Fueguino de Turismo, 145.477. Cuentan de forma distinta y no son comparables.</p>
+ <p class="note">Son cifras de una asociación privada del sector, no estadística oficial. 2025/26 es una temporada ya terminada que la asociación informó después (dato informado, no proyección); 2026/27 es proyectado. La suma de los tres puertos es el total del país según esa asociación. Para 2025/26 no hay dato oficial de Puerto Madryn.</p>
+ <h3>Fuentes</h3><p class="src">${S.clia} (2025/26 informado; 2026/27 proyectado). Contexto: ${S.agp}; ${S.appm}; ${S.inf}.</p>`);
+}
+
+/* ---------- 2. flujos ---------- */
+function mapaFlujos(){
+ document.getElementById("mtitle").textContent="Escalas que llegan y salen de Buenos Aires";
+ seg([["hacia","Llegan a Buenos Aires"],["desde","Salen de Buenos Aires"]],"flujos",mapaFlujos);
+ const proj=regional();const hacia=state.flujos==="hacia";
+ const vals=REG.map((_,i)=>hacia?d3.sum(OD[i]):d3.sum(OD,r=>r[i]));const tot=d3.sum(vals);
+ const w=d3.scaleSqrt().domain([0,320]).range([0,26]);const ba=proj(L.BA.ll);
+ const order=d3.range(7).sort((a,b)=>vals[b]-vals[a]);
+ order.forEach(i=>{if(vals[i]===0)return;const p=proj(REGLL[i]);const mx=(p[0]+ba[0])/2,my=(p[1]+ba[1])/2;const dx=ba[0]-p[0],dy=ba[1]-p[1];const len=Math.hypot(dx,dy);const off=Math.min(60,len*0.22);const cx=mx-dy/len*off,cy=my+dx/len*off;
+  const a=hacia?p:ba,b=hacia?ba:p;
+  gZoom.append("path").attr("class","flow"+(hacia?"":" out")).attr("d",`M${a[0]},${a[1]} Q${cx},${cy} ${b[0]},${b[1]}`).attr("stroke-width",Math.max(1.6,w(vals[i]))).attr("data-tip",`<b>${REG[i]}</b><br>${hacia?"Procedencia de":"Destino de"} ${vals[i]} de ${tot} escalas (${pc(vals[i]/tot*100)})<br><span style="color:var(--muted)">Posición: ${REGNOTE[i]}</span>`)});
+ order.filter(i=>vals[i]>0).forEach(i=>{const p=proj(REGLL[i]);const g=marker(p);g.attr("data-tip",`<b>${REG[i]}</b><br>${vals[i]} ${vals[i]===1?"escala":"escalas"} (${pc(vals[i]/tot*100)})<br><span style="color:var(--muted)">Posición: ${REGNOTE[i]}</span>`);g.append("circle").attr("r",i===6?5:6).attr("fill",hacia?"var(--turq-d)":"var(--fuc)").attr("stroke","var(--halo)").attr("stroke-width",2);
+  place(p,`${REG[i]} · ${vals[i]}`,i===6?-9:9,i===0?-12:(i===5||i===3||i===2?-8:4),false,i===6?"end":"start")});
+ const pb=marker(ba);pb.attr("data-tip","<b>Buenos Aires</b><br>Todas las escalas del mapa pasan por este puerto.");pb.append("circle").attr("r",9).attr("fill","var(--ink)").attr("stroke","var(--halo)").attr("stroke-width",2.5);place(ba,"Buenos Aires",-12,18,true,"end");
+ legend(`<span><span class="sw" style="background:${hacia?"var(--turq)":"var(--fuc)"}"></span>Líneas animadas: sentido ${hacia?"hacia":"desde"} Buenos Aires</span><span>Grosor proporcional a la cantidad de escalas</span>`);
+ side(`<h3>Qué muestra</h3><p class="how">Cada escala programada en Buenos Aires tiene un puerto de procedencia y uno de destino. Las líneas se dibujan desde ${hacia?"la procedencia hacia":"Buenos Aires hacia el destino de"} Buenos Aires. Uruguay concentra la mayoría: ${pc(vals[0]/tot*100)} de las escalas ${hacia?"llegan desde":"salen hacia"} ese país.</p>
+ <h3>Escalas por región (${hacia?"procedencia":"destino"})</h3>${barras(order.filter(i=>vals[i]>0).map(i=>[REG[i],vals[i]]),r=>`${r[1]} · ${pc(r[1]/tot*100)}`)}
+ <p class="note">Son 465 escalas programadas de 2023/24 a 2026/27, no recorridos reales. Uruguay, Brasil y Chile se ubican en un puerto de referencia dentro de cada región, y los datos no distinguen puertos concretos. Contraste con datos reales de Puerto Madryn: de las escalas en Buenos Aires con origen o destino Madryn, 16 se confirman y 6 no se encuentran.</p>
+ <h3>Fuentes</h3><p class="src">${S.agp} (programado). Elaboración propia.</p>`);
+}
+
+/* ---------- 3. Río de la Plata ---------- */
+function mapaRio(){
+ document.getElementById("mtitle").textContent="Complemento: no son cruceros. Pasajeros de transbordadores en puertos uruguayos";
+ seg([["2025","2025"],["2024","2024"]],"rio",mapaRio);
+ const W=760,H=470;const box={type:"MultiPoint",coordinates:[[-59.7,-35.9],[-54.4,-33.9]]};
+ const proj=d3.geoMercator().fitExtent([[6,6],[W-6,H-6]],box);base(W,H,proj,sud.features.filter(f=>["032","858"].includes(idp(f))),{maxK:10});
+ [["ARGENTINA",[-58.3,-35.4]],["URUGUAY",[-55.6,-33.95]],["Río de la Plata",[-57.2,-34.95]]].forEach(([t,ll])=>{const p=proj(ll);gZoom.append("text").attr("class","lbl geo").attr("x",p[0]).attr("y",p[1]).attr("text-anchor","middle").text(t)});
+ const y=state.rio;const data={COL:{2025:2135550,2024:2177670},MVD:{2025:795577,2024:612984}};const r=d3.scaleSqrt().domain([0,2300000]).range([0,48]);
+ const ba=proj(L.BA.ll);
+ ["COL","MVD"].forEach(k=>{const p=proj(L[k].ll);gZoom.append("path").attr("d",`M${ba[0]},${ba[1]} L${p[0]},${p[1]}`).attr("stroke","var(--muted)").attr("stroke-width",1.5).attr("stroke-dasharray","4 5").attr("fill","none").attr("vector-effect","non-scaling-stroke")});
+ ["COL","MVD"].forEach(k=>{const p=proj(L[k].ll);const g=marker(p);const v=data[k][y],o=data[k][y==="2025"?"2024":"2025"];
+  g.attr("data-tip",`<b>Puerto de ${L[k].n}</b><br>${y}: ${f0(v)} pasajeros<br>${y==="2025"?"2024":"2025"}: ${f0(o)}<br>Variación 2025 sobre 2024: ${data[k][2025]>=data[k][2024]?"+":"−"}${pc(Math.abs(data[k][2025]/data[k][2024]-1)*100)}`);
+  g.append("circle").attr("class","main").attr("r",r(v));g.append("circle").attr("r",3).attr("fill","var(--turq-d)");place(p,`${L[k].n} · ${f0(v)}`,r(v)+8,k==="COL"?-6:4,true)});
+ const pb=marker(ba);pb.attr("data-tip","<b>Buenos Aires</b><br>Sin dato propio: la fuente es de los puertos uruguayos y no informa el otro extremo del viaje.");pb.append("circle").attr("r",8).attr("fill","var(--card)").attr("stroke","var(--ink)").attr("stroke-width",2.5);place(ba,"Buenos Aires (sin dato propio)",12,24,true,"start");
+ legend(`<span><span class="sw" style="background:var(--turq)"></span>Pasajeros en el puerto uruguayo, ${y}</span><span>Línea punteada: referencia al vínculo con Buenos Aires, no es un flujo medido</span>`);
+ const tot25=2135550+795577,tot24=2177670+612984;
+ side(`<p class="note"><strong>Complemento: no son cruceros.</strong> Los transbordadores cruzan el Río de la Plata; se muestran como contexto del transporte de pasajeros por agua.</p><h3>Qué muestra</h3><p class="how">Pasajeros que embarcan y desembarcan en Colonia y Montevideo, los dos puertos uruguayos con servicios de transbordadores. En 2025 sumaron ${f0(tot25)}, un ${pc((tot25/tot24-1)*100)} más que en 2024. Colonia lidera, pero cayó 1,9%; Montevideo creció 29,8%.</p>
+ <h3>Dos fuentes que no coinciden</h3>
+ <p class="how">Colonia y Montevideo, según la Administración Nacional de Puertos (Uruguay), dato oficial: 2.931.127 pasajeros en 2025 y 2.790.654 en 2024. Todos los puertos uruguayos, según Datamar News (prensa sobre datos oficiales): 2.941.596 en 2025 y 2.799.801 en 2024. Diferencia: 10.469 y 9.147.</p>
+ <p class="note">Se muestran las dos cifras porque no se pudo conciliar la diferencia. Probablemente la nota de prensa incluye otros puertos uruguayos además de Colonia y Montevideo (diferencia de perímetro), pero eso está por verificar.</p>
+ <p class="how" style="margin-top:8px">Vehículos 2025: Colonia 206.991 (180.582 en 2024) y Montevideo 92.589 (78.943 en 2024).</p>
+ <p class="note">La fuente describe el tráfico de cada puerto uruguayo y no el origen y destino de cada viaje, por eso no se puede dibujar un flujo hacia Buenos Aires. Una nota de prensa informa 2.941.596 pasajeros en todos los puertos de la Administración Nacional de Puertos de Uruguay en 2025; difiere en 10.469 y queda por conciliar. Las cifras de récord de Colonia Express (2,6 millones) son declaraciones de la empresa.</p>
+ <h3>Fuentes</h3><p class="src">${S.anp} (real). Prensa: Datamar News.</p>`);
+}
+
+/* ---------- mundo ---------- */
+const WW=960,WH=520;
+function worldBase(fill,tipf,maxK=8){const feats=world.features.filter(f=>idp(f)!=="010");const proj=d3.geoNaturalEarth1().fitExtent([[4,4],[WW-4,WH-4]],{type:"FeatureCollection",features:feats});base(WW,WH,proj,feats,{fill,tip:tipf,maxK});return proj}
+/* ---------- 4. procedencia ---------- */
+function mapaProc(){
+ document.getElementById("mtitle").textContent="De dónde vienen los cruceristas de Ushuaia";
+ seg([["2025/26","2025/26"],["2024/25","2024/25"],["2023/24","2023/24"],["2022/23","2022/23"]],"proc",mapaProc);
+ const d=PROC[state.proc];const m=new Map(d.rows.map(r=>[r[0],r]));
+ const col=v=>v>=50000?"#00566a":v>=10000?"#00798c":v>=5000?"#3fb0c1":"#9fdbe4";
+ const fill=function(f){const r=m.get(idp(f));return r?col(r[2]):"var(--nodata)"};
+ const proj=worldBase(null,null,10);
+ svg.selectAll(".land").style("fill",function(){const r=m.get(this.getAttribute("data-id"));return r?col(r[2]):null}).attr("data-tip",function(){const id=this.getAttribute("data-id"),nom=this.getAttribute("data-name");const r=m.get(id);if(!r){return nom?`<b>${nom}</b><br><span style="color:var(--muted)">Sin dato en la fuente</span>`:null}return `<b>${nom||r[1]}</b><br>${f0(r[2])} cruceristas<br>${pc(r[2]/d.tot*100)} del total de ${f0(d.tot)}`}).style("cursor",function(){return m.get(this.getAttribute("data-id"))?"pointer":"default"});
+ gZoom.selectAll(".land").filter(function(){return !m.get(this.getAttribute("data-id"))}).style("fill","var(--nodata)");
+ const pu=proj(L.USH.ll);const g=marker(pu);g.attr("data-tip","<b>Ushuaia</b><br>Puerto de destino de los cruceristas.");g.append("circle").attr("r",6).attr("fill","var(--fuc)").attr("stroke","var(--halo)").attr("stroke-width",2);place(pu,"Ushuaia",9,4,true);
+ legend(`<span><span class="sw" style="background:#00566a"></span>50.000 o más</span><span><span class="sw" style="background:#00798c"></span>10.000 a 49.999</span><span><span class="sw" style="background:#3fb0c1"></span>5.000 a 9.999</span><span><span class="sw" style="background:#9fdbe4"></span>menos de 5.000</span><span><span class="sw" style="background:var(--nodata)"></span>sin dato</span>`);
+ const rows=d.rows.map(r=>[r[1],f0(r[2]),pc(r[2]/d.tot*100)]);const mx=d.rows[0][2];
+ const arg=d.rows.findIndex(r=>r[0]==="032");
+ side(`<h3>Qué muestra</h3><p class="how">País de residencia de los cruceristas que pasaron por Ushuaia en la temporada ${state.proc}, sobre un total de ${f0(d.tot)}. Estados Unidos es el mercado dominante: ${pc(d.rows[0][2]/d.tot*100)}. ${arg>=0?`Argentina ocupa el puesto ${arg+1}, con ${f0(d.rows[arg][2])} cruceristas (${pc(d.rows[arg][2]/d.tot*100)}).`:"Argentina no figura en los países publicados para esta temporada."}</p>
+ <h3>Cruceristas por país</h3>${d.rows.map(r=>`<div class="bar${r[0]==="032"?" warn":""}"><span class="n">${r[1]}</span><span class="b" style="width:${r[2]/mx*40}%"></span><span class="v">${f0(r[2])} · ${pc(r[2]/d.tot*100)}</span></div>`).join("")}
+ <p class="note">${d.note} Los porcentajes son un cálculo propio sobre el total publicado. Cruceristas: pasajeros de todas las modalidades (antárticos, regionales e internacionales) que pasaron por el puerto.</p>
+ <h3>Fuentes</h3><p class="src">${S.inf}. Tipo de dato: real.</p>`);
+}
+
+/* ---------- 5. capital ---------- */
+function mapaCap(){
+ document.getElementById("mtitle").textContent="Origen del capital de las navieras";
+ const c=document.getElementById("ctrl");c.innerHTML="";
+ const sel=document.createElement("select");sel.setAttribute("aria-label","Puerto y temporada");sel.id="capsel";sel.style.cssText="font:600 14px var(--body);padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)";
+ CAPCOLS.forEach((t,i)=>{const o=document.createElement("option");o.value=i;o.textContent=t;if(i===state.cap)o.selected=true;sel.appendChild(o)});sel.onchange=()=>{state.cap=+sel.value;mapaCap()};c.appendChild(sel);c.style.border="0";
+ const j=state.cap,tot=CAPTOT[j],unit=CAPUNIT[j];
+ const byC=new Map();CAP.forEach(r=>r[1].forEach(id=>byC.set(id,r)));
+ const mx=d3.max(CAP,r=>r[2][j])||1;const color=d3.scaleSequential(d3.interpolateRgb("#bfe8ee","#00566a")).domain([0,Math.sqrt(mx)]);
+ const proj=worldBase(null,null,10);
+ svg.selectAll(".land").style("fill",function(){const r=byC.get(this.getAttribute("data-id"));return r&&r[2][j]>0?color(Math.sqrt(r[2][j])):"var(--nodata)"}).attr("data-tip",function(){const id=this.getAttribute("data-id"),nom=this.getAttribute("data-name");const r=byC.get(id);if(r&&r[2][j]>0)return `<b>${r[0]}</b>${nom&&nom.startsWith("Islas Malvinas")?` · ${nom}`:""}<br>${r[2][j]} ${unit} (${pc(r[2][j]/tot*100)})${r[3]?`<br><span style="color:var(--muted)">${r[3]}</span>`:""}`;return nom?`<b>${nom}</b><br><span style="color:var(--muted)">Sin navieras con capital en este país para la selección</span>`:null}).style("cursor",function(){const r=byC.get(this.getAttribute("data-id"));return r&&r[2][j]>0?"pointer":"default"});
+ const pins={BA:L.BA,MAD:L.MAD,USH:L.USH};const pk=j<=3?"BA":j===4?"MAD":"USH";const pp=proj(L[pk].ll);const g=marker(pp);g.attr("data-tip",`<b>${L[pk].n}</b><br>Puerto de las ${unit}`);g.append("circle").attr("r",6).attr("fill","var(--fuc)").attr("stroke","var(--halo)").attr("stroke-width",2);place(pp,L[pk].n,9,4,true);
+ legend(`<span>Menos<span class="grad" style="background:linear-gradient(90deg,#bfe8ee,#00566a)"></span>Más (${mx} ${unit.split(" ")[0]})</span><span><span class="sw" style="background:var(--nodata)"></span>sin navieras de ese país</span>`);
+ const known=d3.sum(CAP,r=>r[2][j]);const noC=CAPNO.map(r=>[r[0],r[1][j]]);
+ const ver=noC[3][1];
+ const rows=[...CAP.map(r=>[r[0],r[2][j]]),...noC].filter(r=>r[1]>0).sort((a,b)=>b[1]-a[1]);const mxr=rows[0][1];
+ side(`<h3>Qué muestra</h3><p class="how">País de la sede, bandera o accionista de control de la naviera de cada escala o arribo. Selección: <b>${CAPCOLS[j]}</b>, ${tot} ${unit}. ${ver?`<b>${ver} (${pc(ver/tot*100)}) tienen el capital por verificar.</b>`:"Todos tienen capital clasificado."}</p>
+ <h3>Escalas o arribos por categoría de origen</h3>${rows.map(r=>`<div class="bar${r[0]==="Por verificar"?" warn":""}"><span class="n">${r[0]}</span><span class="b" style="width:${r[1]/mxr*38}%"></span><span class="v">${r[1]} · ${pc(r[1]/tot*100)}</span></div>`).join("")}
+ <p class="note">Las categorías sin país (empresa cotizada en bolsa sin accionista de control, control compartido, fondos de inversión con país por verificar y por verificar) están en la lista y no se pintan en el mapa. Las marcadas como "secundaria" se infirieron de fuentes de segunda mano. No es la bandera de los buques, que se analiza aparte para Puerto Madryn.</p>
+ <h3>Fuentes</h3><p class="src">Elaboración propia a partir de prensa, comunicados de las empresas y ${S.sec}. Escalas: ${j<=3?S.agp:j===4?S.appm:S.inf}.</p>`);
+}
+
+
+/* ---------- 6. Red patagónica ---------- */
+const RED={
+ temp:["2023/24","2024/25","2025/26","2026/27"],
+ // [procedencia, destino] por temporada: escalas en Buenos Aires cuyo puerto anterior (procedencia) o siguiente (destino) es el puerto patagónico
+ MAD:{proc:[4,3,6,7],dest:[3,5,5,7],otroProc:{"Uruguay":13,"Brasil":1,"Otros":6},otroDest:{"Uruguay":17,"Brasil":1,"Otros":2}},
+ USH:{proc:[11,4,5,2],dest:[3,3,6,5],otroProc:{"Uruguay":16,"Brasil":0,"Otros":6},otroDest:{"Uruguay":13,"Brasil":1,"Otros":3}}
+};
+function mapaRed(){
+ document.getElementById("mtitle").textContent="Red patagónica: escalas en Buenos Aires vinculadas con Puerto Madryn y Ushuaia";
+ seg([["hacia","Llegan a Buenos Aires desde…"],["desde","Salen de Buenos Aires hacia…"]],"red",mapaRed);
+ const proj=regional();const hacia=state.red==="hacia";const ba=proj(L.BA.ll);
+ const k=hacia?"proc":"dest";
+ const tot={MAD:d3.sum(RED.MAD[k]),USH:d3.sum(RED.USH[k])};
+ const w=d3.scaleSqrt().domain([0,25]).range([0,12]);
+ ["MAD","USH"].forEach(id=>{const p=proj(L[id].ll);const mx=(p[0]+ba[0])/2,my=(p[1]+ba[1])/2;const dx=ba[0]-p[0],dy=ba[1]-p[1];const len=Math.hypot(dx,dy);const off=len*0.12;const cx=mx-dy/len*off,cy=my+dx/len*off;
+  const a=hacia?p:ba,b=hacia?ba:p;
+  gZoom.append("path").attr("class","flow"+(hacia?"":" out")).attr("d",`M${a[0]},${a[1]} Q${cx},${cy} ${b[0]},${b[1]}`).attr("stroke-width",Math.max(1.6,w(tot[id]))).attr("data-tip",`<b>${L[id].n}</b><br>${tot[id]} escalas en Buenos Aires ${hacia?"con procedencia":"con destino"} ${L[id].n} (2023/24 a 2026/27)`)});
+ ["MAD","USH"].forEach(id=>{const p=proj(L[id].ll);const g=marker(p);g.attr("data-tip",`<b>${L[id].n}</b><br>${tot[id]} ${tot[id]===1?"escala":"escalas"}`);g.append("circle").attr("r",7).attr("fill",hacia?"var(--turq-d)":"var(--fuc)").attr("stroke","var(--halo)").attr("stroke-width",2);place(p,`${L[id].n} · ${tot[id]}`,10,4)});
+ const pb=marker(ba);pb.append("circle").attr("r",9).attr("fill","var(--ink)").attr("stroke","var(--halo)").attr("stroke-width",2.5);place(ba,"Buenos Aires",-12,18,true,"end");
+ const pm=proj(L.MVD.ll);
+ legend(`<span><span class="sw" style="background:${hacia?"var(--turq)":"var(--fuc)"}"></span>Sentido ${hacia?"hacia":"desde"} Buenos Aires</span><span>Grosor proporcional a la cantidad de escalas</span><span>Son tramos de un viaje, no el itinerario completo</span>`);
+ const oth=(o)=>Object.entries(o).filter(e=>e[1]>0).map(e=>e[0]+" "+e[1]).join(", ");
+ side(`<h3>Qué muestra</h3><p class="how">De las 465 escalas programadas en Buenos Aires (2023/24 a 2026/27), ${d3.sum(RED.MAD.proc)+d3.sum(RED.MAD.dest)} tienen Puerto Madryn como puerto anterior o siguiente y ${d3.sum(RED.USH.proc)+d3.sum(RED.USH.dest)} tienen Ushuaia. Ushuaia es mucho más grande que Madryn en pasajeros, pero casi no pasa por Buenos Aires: la mayoría de sus arribos son viajes antárticos que salen y vuelven a Ushuaia.</p>
+ <h3>Escalas en Buenos Aires por temporada (${hacia?"llegan desde":"salen hacia"})</h3>${barras(RED.temp.flatMap((t,i)=>[[`${t} · Madryn`,RED.MAD[k][i]],[`${t} · Ushuaia`,RED.USH[k][i]]]),r=>String(r[1]))}
+ <h3>Qué hay del otro lado de Buenos Aires</h3>
+ <p class="how"><b>Madryn → Buenos Aires → siguiente puerto:</b> ${oth(RED.MAD.otroProc)}.<br><b>Puerto anterior → Buenos Aires → Madryn:</b> ${oth(RED.MAD.otroDest)}.<br><b>Ushuaia → Buenos Aires → siguiente puerto:</b> ${oth(RED.USH.otroProc)}.<br><b>Puerto anterior → Buenos Aires → Ushuaia:</b> ${oth(RED.USH.otroDest)}.</p>
+ <p class="note">Contraste con datos reales de la Administración Portuaria Puerto Madryn: de 87 escalas reales en 2023/24 y 2024/25, 45 (52%) tienen el mismo buque en Buenos Aires dentro de 3 días. Es un cruce de buque y fecha, no prueba el mismo itinerario. Para Ushuaia y para Madryn 2025/26 no hay base real con la cual contrastar. Los datos no informan las escalas intermedias (por ejemplo Punta Arenas o Puerto Argentino): solo el puerto anterior y el siguiente a Buenos Aires.</p>
+ <h3>Fuentes</h3><p class="src">${S.agp} (programado). Madryn real: ${S.appm}. Cruces: elaboración propia.</p>`);
+}
+
+/* ---------- navegación ---------- */
+const TABS=[["puertos","1. Puertos y pasajeros",mapaPuertos,"seg"],["flujos","2. Flujos hacia Buenos Aires",mapaFlujos,"seg"],["rio","3. Transbordadores del Río de la Plata (complemento)",mapaRio,"seg"],["procedencia","4. Procedencia en Ushuaia",mapaProc,"seg"],["capital","5. Origen del capital",mapaCap,"sel"],["red","6. Red patagónica",mapaRed,"seg"]];
+const tabsEl=document.getElementById("tabs");
+TABS.forEach(([id,t])=>{const b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.id="t-"+id;b.textContent=t;b.onclick=()=>go(id);tabsEl.appendChild(b)});
+function go(id,skip){cur=id;curZoomK=1;TABS.forEach(([i])=>document.getElementById("t-"+i).setAttribute("aria-selected",i===id));const t=TABS.find(x=>x[0]===id);const c=document.getElementById("ctrl");c.style.border="";hideTip();t[2]();if(!skip){try{history.replaceState(null,"","#"+id)}catch(e){location.hash=id}}}
+window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(TABS.some(t=>t[0]===h)&&h!==cur)go(h,true)});
+Promise.all([d3.json("world.json"),d3.json("sudam.json")]).then(([w,s])=>{world=w;sud=s;const h=location.hash.slice(1);go(TABS.some(t=>t[0]===h)?h:"puertos",true)}).catch(e=>{document.getElementById("side").innerHTML="<p>No se pudo cargar el mapa base. Recargá la página.</p>"});
+</script>
+<script src="../js/analisis.js"></script>
+</body>
+</html>

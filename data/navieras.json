@@ -1,0 +1,389 @@
+{
+ "columnas": [
+  "Línea / operador (clasificación propia)",
+  "Grupo",
+  "Estado de verificación",
+  "Categoría comparable de origen del capital"
+ ],
+ "filas": 54,
+ "datos": [
+  {
+   "Línea / operador (clasificación propia)": "AIDA Cruises",
+   "Grupo": "Carnival Corporation & plc",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Antarctica21",
+   "Grupo": "Antarctica21",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Chile",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Antarpply Expeditions",
+   "Grupo": "Antarpply Expeditions (grupo accionista no identificado)",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Atlas Ocean Voyages",
+   "Grupo": "Mystic Invest Holding",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Portugal",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Aurora Expeditions",
+   "Grupo": "Aurora Expeditions",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Australia",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Australis",
+   "Grupo": "Australis S.A. Holding",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Chile",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Azamara",
+   "Grupo": "Sycamore Partners",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Estados Unidos (fondo de capital privado)",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Big Blue Expeditions",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Carnival Cruise Line",
+   "Grupo": "Carnival Corporation & plc",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Celebrity Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Costa Cruceros",
+   "Grupo": "Carnival Corporation & plc",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Crystal",
+   "Grupo": "A&K Travel Group Ltd",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Cunard",
+   "Grupo": "Carnival Corporation & plc",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Expedition Experience",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Exploris / Discoverer (por verificar)",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Fred. Olsen",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "G Adventures",
+   "Grupo": "G Travel Community (holding creada en 2023: G Adventures, G Touring, TruTravels y la ONG Planeterra)",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Canadá",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "HX (Hurtigruten Expeditions)",
+   "Grupo": "Hurtigruten Expeditions Holdings Ltd (HX)",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Fondos de inversión (país por verificar)",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Hapag-Lloyd Cruises",
+   "Grupo": "TUI Cruises (JV 50/50 TUI AG – Royal Caribbean)",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Control compartido (Alemania / EE.UU.)",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Hebridean Sky (operador por verificar)",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Holland America Line",
+   "Grupo": "Carnival Corporation & plc",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "La Datcha (yate)",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Lindblad Expeditions",
+   "Grupo": "Lindblad Expeditions Holdings, Inc. (Nasdaq: LIND)",
+   "Estado de verificación": "Verificada",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "MSC Cruises",
+   "Grupo": "MSC Group (Mediterranean Shipping Company)",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Suiza / Italia (familia Aponte) [secundaria]",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Nicko Cruises",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Noble Caledonia",
+   "Grupo": "Noble Caledonia Ltd",
+   "Estado de verificación": "Secundaria",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Norwegian Cruise Line",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Oceania Cruises",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Oceanwide Expeditions",
+   "Grupo": "Oceanwide Expeditions",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Países Bajos [secundaria]",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Oceanwide/otros",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Octopus (yate)",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Pacific World (operador por verificar)",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Peace Boat",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Phoenix Reisen",
+   "Grupo": "Phoenix Reisen GmbH",
+   "Estado de verificación": "Secundaria",
+   "Categoría comparable de origen del capital": "Alemania [secundaria]",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Plantours",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Polar Latitudes",
+   "Grupo": "Polar Latitudes Expeditions (fusión con Albatros Expeditions; marca única desde 2026) — grupo NECT (Nordic Expedition Cruise and Travel)",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Ponant",
+   "Grupo": "Ponant Explorations Group (Artémis)",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Francia",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Poseidon Expeditions",
+   "Grupo": "Poseidon Expeditions (Poseidon Arctic Voyages)",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Princess Cruises",
+   "Grupo": "Carnival Corporation & plc",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Quark Expeditions",
+   "Grupo": "Travelopia Group Holdings Ltd",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Estados Unidos (fondo de capital privado)",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Rederij Bark Europa",
+   "Grupo": "Rederij Bark EUROPA B.V.",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Regent Seven Seas Cruises",
+   "Grupo": "Norwegian Cruise Line Holdings Ltd.",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Royal Caribbean International",
+   "Grupo": "Royal Caribbean Group",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Saga",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Scenic",
+   "Grupo": "Scenic Group",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Australia",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Seabourn",
+   "Grupo": "Carnival Corporation & plc",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Silversea Cruises",
+   "Grupo": "Royal Caribbean Group",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Cotizada, sin accionista de control",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Sin clasificar",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "SixtySix Expeditions",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Swan Hellenic",
+   "Grupo": "Swan Hellenic (Capstans Ltd, Valbridge Ltd, Diamant Ltd)",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Chipre",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Terra Nova Expeditions",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "The World (residencial)",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Viking",
+   "Grupo": "Viking Holdings Ltd",
+   "Estado de verificación": "Verificada parcialmente",
+   "Categoría comparable de origen del capital": "Noruega (fundador) — domicilio Bermudas / operación Suiza",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  },
+  {
+   "Línea / operador (clasificación propia)": "Villa Vie Residences",
+   "Grupo": "Por verificar",
+   "Estado de verificación": "Por verificar",
+   "Categoría comparable de origen del capital": "Por verificar",
+   "_tipo_dato": "Verificación del capital (ver columna Estado de verificación)"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noai, noimageai">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indicadores económicos · Diagnóstico Cruceros en Argentina</title>
+<meta name="description" content="Concentración por naviera (Índice de Herfindahl-Hirschman y participación de las 4 mayores) y embudo del turismo antártico.">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="envoltura">
+    <p class="sitio-nombre"><a href="index.html">Diagnóstico Cruceros en Argentina</a></p>
+    <nav class="menu" aria-label="Secciones">
+      <a href="index.html" class="inicio">Inicio</a>
+      <a href="cruces.html">Cruces y gráficos</a>
+      <a href="rutas.html">Rutas e itinerarios</a>
+      <a href="indicadores.html" aria-current="page">Indicadores económicos</a>
+      <a href="malvinas.html">Malvinas</a>
+      <a href="normativa.html">Normativa</a>
+      <a href="mapas/index.html">Mapas</a>
+    </nav>
+    <h1>Indicadores económicos</h1>
+    <p class="bajada">Cuánto se concentra el mercado en pocas navieras, y qué parte del turismo antártico mundial pasa por Ushuaia.</p>
+  </div>
+</header>
+
+<main id="principal" class="envoltura">
+  <section id="analisis" data-pagina="indicadores" data-base="data/" aria-label="Análisis"></section>
+  <section class="panel" aria-labelledby="t-conc" style="margin-top:20px">
+    <h2 id="t-conc">Concentración por naviera</h2>
+    <div class="explicacion">
+      <p><strong>Cómo se lee.</strong> El <strong>Índice de Herfindahl-Hirschman</strong> mide si un mercado está repartido entre muchas empresas o concentrado en pocas. Va de 0 (muchas empresas chicas) a 10.000 (una sola empresa). Menos de 1.500 es concentración baja; entre 1.500 y 2.500, moderada; más de 2.500, alta. Se usan los cortes de 1.500 y 2.500 de las guías de Estados Unidos de 2010. Las de 2023 bajaron el corte de concentración alta a 1.800. Se calcula sumando el cuadrado de la participación (en porcentaje) de cada empresa.</p>
+      <p>La <strong>participación de las 4 mayores</strong> dice qué porcentaje del total se llevan las cuatro empresas más grandes.</p>
+    </div>
+    <div class="controles" style="margin:12px 0">
+      <div class="campo"><label for="c-base">Puerto y fuente</label><select id="c-base"></select></div>
+      <div class="campo"><label for="c-temp">Temporada</label><select id="c-temp"></select></div>
+      <div class="campo"><label for="c-medida">Medir según</label><select id="c-medida"></select></div>
+      <div class="campo"><label for="c-nivel">Empresa entendida como</label>
+        <select id="c-nivel"><option value="linea">Línea (marca de la naviera)</option><option value="grupo">Grupo (empresa controlante)</option></select></div>
+    </div>
+    <div id="c-res" aria-live="polite"></div>
+    <h3 class="subtitulo">Resumen: todos los puertos y temporadas</h3>
+    <p class="nota-panel">Calculado por línea (la marca de la naviera). El resultado cambia si se mide por grupo. Buenos Aires llega a concentración alta en 2024-25 (2.743). Puerto Madryn es alta en 2023-24 (2.778) y 2024-25 (3.002). Cada barra usa su propia fuente y tipo de dato: las cifras no se suman entre puertos. Pasá el mouse sobre cada barra para ver el detalle.</p>
+    <div id="c-resumen"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-emb">
+    <h2 id="t-emb">Embudo del turismo antártico</h2>
+    <p class="fuente-panel" id="e-fuentes"></p>
+    <div id="e-embudo"></div>
+    <h3 class="subtitulo">Serie por temporada: todo el turismo antártico frente a Ushuaia</h3>
+    <div id="e-serie"></div>
+  </section>
+</main>
+
+<script src="lib/d3.min.js"></script>
+<script src="js/indicadores.js"></script>
+<script src="js/analisis.js"></script>
+</body>
+</html>

@@ -1,0 +1,505 @@
+{
+ "titulo": "Embudo del turismo antártico: asociación internacional de operadores antárticos (IAATO) frente a Ushuaia",
+ "fuentes": [
+  "Asociación Internacional de Operadores Turísticos Antárticos (IAATO)",
+  "Instituto Fueguino de Turismo"
+ ],
+ "bloques": {
+  "A_2023_24": {
+   "columnas": [
+    "IAATO · Buques",
+    "IAATO · Viajes",
+    "IAATO · Pasajeros",
+    "INFUETUR · Viajes",
+    "INFUETUR · Pasajeros",
+    "Pasajeros INFUETUR / IAATO"
+   ],
+   "datos": [
+    {
+     "IAATO · Buques": 51,
+     "IAATO · Viajes": 429,
+     "IAATO · Pasajeros": 71380,
+     "INFUETUR · Viajes": 426,
+     "INFUETUR · Pasajeros": 71157,
+     "Pasajeros INFUETUR / IAATO": 0.996875875595405
+    },
+    {
+     "IAATO · Buques": 9,
+     "IAATO · Viajes": 24,
+     "IAATO · Pasajeros": 43224,
+     "INFUETUR · Viajes": 21,
+     "INFUETUR · Pasajeros": 40340,
+     "Pasajeros INFUETUR / IAATO": 0.933277808624838
+    },
+    {
+     "IAATO · Buques": 33,
+     "IAATO · Viajes": 116,
+     "IAATO · Pasajeros": 7468,
+     "INFUETUR · Viajes": null,
+     "INFUETUR · Pasajeros": null,
+     "Pasajeros INFUETUR / IAATO": null
+    },
+    {
+     "IAATO · Buques": 93,
+     "IAATO · Viajes": 569,
+     "IAATO · Pasajeros": 122072,
+     "INFUETUR · Viajes": 447,
+     "INFUETUR · Pasajeros": 111497,
+     "Pasajeros INFUETUR / IAATO": 0.913370797562095
+    },
+    {
+     "IAATO · Buques": null,
+     "IAATO · Viajes": null,
+     "IAATO · Pasajeros": 122072,
+     "INFUETUR · Viajes": "Diferencia",
+     "INFUETUR · Pasajeros": 0,
+     "Pasajeros INFUETUR / IAATO": null
+    }
+   ]
+  },
+  "B_2025_26": {
+   "columnas": [
+    "IAATO · Pasajeros",
+    "INFUETUR · Pasajeros",
+    "Pasajeros INFUETUR / IAATO"
+   ],
+   "datos": [
+    {
+     "IAATO · Pasajeros": 73372,
+     "INFUETUR · Pasajeros": 69925,
+     "Pasajeros INFUETUR / IAATO": 0.953020225699177
+    },
+    {
+     "IAATO · Pasajeros": 27217,
+     "INFUETUR · Pasajeros": 28389,
+     "Pasajeros INFUETUR / IAATO": 1.04306132196789
+    },
+    {
+     "IAATO · Pasajeros": 12929,
+     "INFUETUR · Pasajeros": null,
+     "Pasajeros INFUETUR / IAATO": null
+    },
+    {
+     "IAATO · Pasajeros": 113518,
+     "INFUETUR · Pasajeros": 98314,
+     "Pasajeros INFUETUR / IAATO": 0.866065293609824
+    },
+    {
+     "IAATO · Pasajeros": 113518,
+     "col4": "Diferencia",
+     "INFUETUR · Pasajeros": 0,
+     "Pasajeros INFUETUR / IAATO": null
+    }
+   ]
+  },
+  "C_serie": {
+   "columnas": [
+    "Temporada",
+    "IAATO · Operadores",
+    "IAATO · Buques y yates",
+    "IAATO · Viajes",
+    "IAATO · Pasajeros que desembarcan",
+    "IAATO · Pasajeros solo crucero",
+    "IAATO · Total pasajeros",
+    "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota",
+    "Ushuaia / IAATO"
+   ],
+   "datos": [
+    {
+     "Temporada": "2013-14",
+     "IAATO · Operadores": 42,
+     "IAATO · Buques y yates": 51,
+     "IAATO · Viajes": 283,
+     "IAATO · Pasajeros que desembarcan": 27735,
+     "IAATO · Pasajeros solo crucero": 9670,
+     "IAATO · Total pasajeros": 37405,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 37075,
+     "Ushuaia / IAATO": 0.991177650046785
+    },
+    {
+     "Temporada": "2014-15",
+     "IAATO · Operadores": 37,
+     "IAATO · Buques y yates": 44,
+     "IAATO · Viajes": 267,
+     "IAATO · Pasajeros que desembarcan": 27243,
+     "IAATO · Pasajeros solo crucero": 9459,
+     "IAATO · Total pasajeros": 36702,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 35509,
+     "Ushuaia / IAATO": 0.967494959402757
+    },
+    {
+     "Temporada": "2015-16",
+     "IAATO · Operadores": 38,
+     "IAATO · Buques y yates": 48,
+     "IAATO · Viajes": 290,
+     "IAATO · Pasajeros que desembarcan": 30369,
+     "IAATO · Pasajeros solo crucero": 8109,
+     "IAATO · Total pasajeros": 38478,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 33066,
+     "Ushuaia / IAATO": 0.859348198970841
+    },
+    {
+     "Temporada": "2016-17",
+     "IAATO · Operadores": 38,
+     "IAATO · Buques y yates": 47,
+     "IAATO · Viajes": 308,
+     "IAATO · Pasajeros que desembarcan": 36938,
+     "IAATO · Pasajeros solo crucero": 7475,
+     "IAATO · Total pasajeros": 44413,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 40604,
+     "Ushuaia / IAATO": 0.914236822551956
+    },
+    {
+     "Temporada": "2017-18",
+     "IAATO · Operadores": 44,
+     "IAATO · Buques y yates": 50,
+     "IAATO · Viajes": 354,
+     "IAATO · Pasajeros que desembarcan": 42711,
+     "IAATO · Pasajeros solo crucero": 9131,
+     "IAATO · Total pasajeros": 51842,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 43165,
+     "Ushuaia / IAATO": 0.832626056093515
+    },
+    {
+     "Temporada": "2018-19",
+     "IAATO · Operadores": 44,
+     "IAATO · Buques y yates": 56,
+     "IAATO · Viajes": 406,
+     "IAATO · Pasajeros que desembarcan": 44619,
+     "IAATO · Pasajeros solo crucero": 10889,
+     "IAATO · Total pasajeros": 55508,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 55221,
+     "Ushuaia / IAATO": 0.994829574115443
+    },
+    {
+     "Temporada": "2019-20",
+     "IAATO · Operadores": 47,
+     "IAATO · Buques y yates": 62,
+     "IAATO · Viajes": 414,
+     "IAATO · Pasajeros que desembarcan": 55875,
+     "IAATO · Pasajeros solo crucero": 18506,
+     "IAATO · Total pasajeros": 74381,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 86409,
+     "Ushuaia / IAATO": 1.16170796305508
+    },
+    {
+     "Temporada": "2021-22",
+     "IAATO · Operadores": 40,
+     "IAATO · Buques y yates": 48,
+     "IAATO · Viajes": 243,
+     "IAATO · Pasajeros que desembarcan": 23508,
+     "IAATO · Pasajeros solo crucero": 0,
+     "IAATO · Total pasajeros": 23508,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 17023,
+     "Ushuaia / IAATO": 0.724136464182406
+    },
+    {
+     "Temporada": "2022-23",
+     "IAATO · Operadores": 50,
+     "IAATO · Buques y yates": 70,
+     "IAATO · Viajes": 542,
+     "IAATO · Pasajeros que desembarcan": 71362,
+     "IAATO · Pasajeros solo crucero": 32730,
+     "IAATO · Total pasajeros": 104092,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 96490,
+     "Ushuaia / IAATO": 0.926968450985667
+    },
+    {
+     "Temporada": "2023-24",
+     "IAATO · Operadores": 55,
+     "IAATO · Buques y yates": 77,
+     "IAATO · Viajes": 569,
+     "IAATO · Pasajeros que desembarcan": 78848,
+     "IAATO · Pasajeros solo crucero": 43224,
+     "IAATO · Total pasajeros": 122072,
+     "Ushuaia (INFUETUR) · Pasajeros antárticos  →  columna siguiente: cuota": 111497,
+     "Ushuaia / IAATO": 0.913370797562095
+    }
+   ]
+  },
+  "D_operadores_2023_24": {
+   "columnas": [
+    "Operador / charterer (IAATO)",
+    "Viajes",
+    "Pasajeros",
+    "% pasajeros",
+    "País informado"
+   ],
+   "datos": [
+    {
+     "Operador / charterer (IAATO)": "Norwegian Cruise Lines Holdings",
+     "Viajes": 10,
+     "Pasajeros": 16279,
+     "% pasajeros": 0.142045652856794,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Celebrity Cruise Lines/Royal Caribbean Group",
+     "Viajes": 5,
+     "Pasajeros": 12480,
+     "% pasajeros": 0.108896722627482,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Hurtigruten Expeditions",
+     "Viajes": 33,
+     "Pasajeros": 9625,
+     "% pasajeros": 0.0839848521866602,
+     "País informado": "Norway"
+    },
+    {
+     "Operador / charterer (IAATO)": "Princess Cruises",
+     "Viajes": 3,
+     "Pasajeros": 7423,
+     "% pasajeros": 0.064770863146138,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Viking Expedition LTD",
+     "Viajes": 21,
+     "Pasajeros": 7422,
+     "% pasajeros": 0.0647621374472095,
+     "País informado": "Norway"
+    },
+    {
+     "Operador / charterer (IAATO)": "Holland America Line",
+     "Viajes": 4,
+     "Pasajeros": 6354,
+     "% pasajeros": 0.0554430909915884,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Ponant",
+     "Viajes": 33,
+     "Pasajeros": 5339,
+     "% pasajeros": 0.046586506579177,
+     "País informado": "France"
+    },
+    {
+     "Operador / charterer (IAATO)": "Atlas Ocean Voyages",
+     "Viajes": 36,
+     "Pasajeros": 5086,
+     "% pasajeros": 0.0443789047502705,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Seabourn Cruise Line Ltd.",
+     "Viajes": 20,
+     "Pasajeros": 4980,
+     "% pasajeros": 0.0434539806638512,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Silversea Cruises Ltd.",
+     "Viajes": 23,
+     "Pasajeros": 4844,
+     "% pasajeros": 0.0422672856095773,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Quark Expeditions",
+     "Viajes": 30,
+     "Pasajeros": 4456,
+     "% pasajeros": 0.0388817144253255,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Albatros Expeditions",
+     "Viajes": 27,
+     "Pasajeros": 4320,
+     "% pasajeros": 0.0376950193710516,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Oceanwide Expeditions",
+     "Viajes": 27,
+     "Pasajeros": 3130,
+     "% pasajeros": 0.0273114376461555,
+     "País informado": "Netherlands"
+    },
+    {
+     "Operador / charterer (IAATO)": "Lindblad Expeditions",
+     "Viajes": 23,
+     "Pasajeros": 2872,
+     "% pasajeros": 0.0250602073226065,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Swan Hellenic",
+     "Viajes": 21,
+     "Pasajeros": 2728,
+     "% pasajeros": 0.0238037066769048,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Scenic Tours (USA) Inc",
+     "Viajes": 17,
+     "Pasajeros": 2695,
+     "% pasajeros": 0.0235157586122648,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Intrepid",
+     "Viajes": 12,
+     "Pasajeros": 2322,
+     "% pasajeros": 0.0202610729119402,
+     "País informado": "Australia"
+    },
+    {
+     "Operador / charterer (IAATO)": "G Adventures",
+     "Viajes": 13,
+     "Pasajeros": 1643,
+     "% pasajeros": 0.0143363233394995,
+     "País informado": "Canada"
+    },
+    {
+     "Operador / charterer (IAATO)": "Hapag-Lloyd Cruises",
+     "Viajes": 8,
+     "Pasajeros": 1541,
+     "% pasajeros": 0.0134463020487941,
+     "País informado": "Germany"
+    },
+    {
+     "Operador / charterer (IAATO)": "Aurora Expeditions",
+     "Viajes": 14,
+     "Pasajeros": 1368,
+     "% pasajeros": 0.0119367561341663,
+     "País informado": "Australia"
+    },
+    {
+     "Operador / charterer (IAATO)": "Polar Latitudes",
+     "Viajes": 11,
+     "Pasajeros": 1321,
+     "% pasajeros": 0.0115266482845276,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Antarpply Expeditions",
+     "Viajes": 15,
+     "Pasajeros": 1244,
+     "% pasajeros": 0.0108547694670343,
+     "País informado": "Argentina"
+    },
+    {
+     "Operador / charterer (IAATO)": "Poseidon Expeditions",
+     "Viajes": 10,
+     "Pasajeros": 948,
+     "% pasajeros": 0.00827196258420299,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Plantours Kreuzfahrten",
+     "Viajes": 3,
+     "Pasajeros": 928,
+     "% pasajeros": 0.00809744860563331,
+     "País informado": "Germany"
+    },
+    {
+     "Operador / charterer (IAATO)": "Azamara",
+     "Viajes": 2,
+     "Pasajeros": 688,
+     "% pasajeros": 0.00600328086279711,
+     "País informado": null
+    },
+    {
+     "Operador / charterer (IAATO)": "ROW Management, LTD",
+     "Viajes": 3,
+     "Pasajeros": 625,
+     "% pasajeros": 0.00545356183030261,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Abercrombie & Kent USA, LLC",
+     "Viajes": 3,
+     "Pasajeros": 405,
+     "% pasajeros": 0.00353390806603609,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Antarctica21",
+     "Viajes": 5,
+     "Pasajeros": 392,
+     "% pasajeros": 0.0034204739799658,
+     "País informado": "Chile"
+    },
+    {
+     "Operador / charterer (IAATO)": "EXPLORIS",
+     "Viajes": 5,
+     "Pasajeros": 360,
+     "% pasajeros": 0.0031412516142543,
+     "País informado": "France"
+    },
+    {
+     "Operador / charterer (IAATO)": "Polar Pioneer Management AS",
+     "Viajes": 7,
+     "Pasajeros": 276,
+     "% pasajeros": 0.00240829290426163,
+     "País informado": "Norway"
+    },
+    {
+     "Operador / charterer (IAATO)": "Noble Caledonia",
+     "Viajes": 2,
+     "Pasajeros": 206,
+     "% pasajeros": 0.00179749397926774,
+     "País informado": "United Kingdom"
+    },
+    {
+     "Operador / charterer (IAATO)": "Rederij Bark Europa B.V.",
+     "Viajes": 4,
+     "Pasajeros": 138,
+     "% pasajeros": 0.00120414645213082,
+     "País informado": "Netherlands"
+    },
+    {
+     "Operador / charterer (IAATO)": "Cheesemans' Ecology Safaris",
+     "Viajes": 1,
+     "Pasajeros": 92,
+     "% pasajeros": 0.000802764301420544,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "Grands Espaces",
+     "Viajes": 1,
+     "Pasajeros": 61,
+     "% pasajeros": 0.000532267634637535,
+     "País informado": "France"
+    },
+    {
+     "Operador / charterer (IAATO)": "EYOS Expeditions Ltd.",
+     "Viajes": 1,
+     "Pasajeros": 13,
+     "% pasajeros": 0.000113434086070294,
+     "País informado": "United States"
+    },
+    {
+     "Operador / charterer (IAATO)": "TOTAL",
+     "Viajes": 453,
+     "Pasajeros": 114604,
+     "% pasajeros": 1,
+     "País informado": null
+    },
+    {
+     "Operador / charterer (IAATO)": "HHI por operador/charterer (pasajeros)",
+     "Viajes": null,
+     "Pasajeros": 652.283262845202,
+     "% pasajeros": null,
+     "País informado": null
+    },
+    {
+     "Operador / charterer (IAATO)": "CR4 por operador/charterer (pasajeros)",
+     "Viajes": null,
+     "Pasajeros": 0.399698090817074,
+     "% pasajeros": null,
+     "País informado": null
+    },
+    {
+     "Operador / charterer (IAATO)": "Cantidad de operadores/charterers",
+     "Viajes": null,
+     "Pasajeros": 35,
+     "% pasajeros": null,
+     "País informado": null
+    }
+   ]
+  }
+ }
+}

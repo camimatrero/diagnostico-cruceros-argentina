@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noai, noimageai">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malvinas · Diagnóstico Cruceros en Argentina</title>
+<meta name="description" content="Cruceros y las Islas Malvinas, Georgias del Sur y Sandwich del Sur: lo que dicen los datos argentinos y las fuentes de la administración británica de las islas, con sus aclaraciones.">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="envoltura">
+    <p class="sitio-nombre"><a href="index.html">Diagnóstico Cruceros en Argentina</a></p>
+    <nav class="menu" aria-label="Secciones">
+      <a href="index.html" class="inicio">Inicio</a>
+      <a href="cruces.html">Cruces y gráficos</a>
+      <a href="rutas.html">Rutas e itinerarios</a>
+      <a href="indicadores.html">Indicadores económicos</a>
+      <a href="malvinas.html" aria-current="page">Malvinas</a>
+      <a href="normativa.html">Normativa</a>
+      <a href="mapas/index.html">Mapas</a>
+    </nav>
+    <h1>Malvinas</h1>
+    <p class="bajada">Cruceros que pasan por las Islas Malvinas y las Islas Georgias del Sur: lo que muestran los datos argentinos y lo que publican las fuentes de la administración británica de las islas, siempre con su etiqueta.</p>
+  </div>
+</header>
+
+<main id="principal" class="envoltura">
+  <section class="panel aclaraciones" aria-labelledby="t-acl" style="margin-top:20px">
+    <h2 id="t-acl">Antes de leer: aclaraciones</h2>
+    <ul>
+      <li><strong>Soberanía.</strong> La Constitución Nacional (Disposición transitoria primera) ratifica la legítima e imprescriptible soberanía argentina sobre las Islas Malvinas, Georgias del Sur y Sandwich del Sur y los espacios marítimos e insulares correspondientes, por ser parte integrante del territorio nacional. En este sitio se escriben <strong>Islas Malvinas</strong>, <strong>Puerto Argentino</strong> e <strong>Islas Georgias del Sur</strong>; las fuentes británicas usan “Falkland Islands”, “Stanley” y “South Georgia”.</li>
+      <li><strong>Dos tipos de fuente.</strong> <span class="etiqueta t-programado">Programado</span> = Administración General de Puertos y Agencia Nacional de Puertos y Navegación (ANPYN), para Buenos Aires. <span class="etiqueta t-britanica">Fuente británica</span> = administración británica de las islas, <strong>no reconocida por Argentina</strong>. Se usan porque son la única fuente publicada sobre llegadas a las islas; se copian tal cual, sin corregir.</li>
+      <li><strong>Qué no se sabe.</strong> Las bases de Ushuaia y de Puerto Madryn no dicen de dónde viene ni adónde va cada buque, y las fuentes británicas no dicen de qué puerto sale cada crucero. Por eso <span class="por-verificar">no se puede calcular cuántos cruceros que pasan por las islas salen de puertos argentinos</span>.</li>
+      <li><strong>Las cifras no se suman.</strong> Un mismo pasajero puede aparecer en Ushuaia, en las islas y en Buenos Aires en un solo viaje. Cada fuente cuenta a su manera.</li>
+      <li><strong>Marco legal argentino.</strong> El Decreto 256/2010 exige autorización previa a todo buque que navegue entre puertos argentinos y puertos de las Islas Malvinas, Georgias del Sur y Sandwich del Sur, o que cruce aguas argentinas hacia ellas. Los datos de este sitio no dicen qué buques tramitaron esa autorización: <span class="por-verificar">Por verificar</span>.</li>
+    </ul>
+  </section>
+
+  <section id="analisis" data-pagina="malvinas" data-base="data/" aria-label="Análisis"></section>
+
+  <div class="tiles" id="m-tiles" style="margin-top:16px"></div>
+
+  <section class="panel" aria-labelledby="t-serie">
+    <h2 id="t-serie">Pasajeros de cruceros que llegan a las Islas Malvinas <span class="etiqueta t-real">Real</span> <span class="etiqueta t-britanica">Fuente británica</span></h2>
+    <p class="fuente-panel" id="f-serie"></p>
+    <div class="grafico" id="g-serie"></div>
+    <div id="tb-serie"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-comp">
+    <h2 id="t-comp">Las islas frente a los puertos argentinos <span class="etiqueta t-otro">Bases no homogéneas</span></h2>
+    <p class="aviso">Cada fuente cuenta distinto y un mismo pasajero puede estar en varias filas. Sirve para ver el orden de magnitud, no para sumar ni para calcular participaciones.</p>
+    <div id="tb-comp"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-nac">
+    <h2 id="t-nac">Nacionalidad de los pasajeros que llegan a las islas <span class="etiqueta t-real">Real</span> <span class="etiqueta t-britanica">Fuente británica</span></h2>
+    <div class="controles" style="margin:10px 0"><div class="campo"><label for="nac-temp">Temporada</label><select id="nac-temp"></select></div></div>
+    <p class="nota-panel" id="nac-arg"></p>
+    <div class="grafico" id="g-nac"></div>
+    <p class="fuente-panel" id="f-nac"></p>
+  </section>
+
+  <section class="panel" aria-labelledby="t-buq">
+    <h2 id="t-buq">Buques, expediciones y gasto en las islas <span class="etiqueta t-real">Real</span> <span class="etiqueta t-britanica">Fuente británica</span></h2>
+    <p class="nota-panel">Buque de expedición: menos de 500 pasajeros. Crucero grande: 500 pasajeros o más (definición de la fuente).</p>
+    <div id="tb-buq"></div>
+    <h3 class="subtitulo">Gasto por pasajero en tierra (en libras esterlinas)</h3>
+    <div id="tb-gasto"></div>
+    <h3 class="subtitulo">Gasto total de los pasajeros de cruceros por temporada (en libras esterlinas)</h3>
+    <div class="grafico" id="g-gasto"></div>
+    <h3 class="subtitulo">¿Qué tan importantes fueron las islas al elegir el crucero? (encuesta a pasajeros, % de respuestas)</h3>
+    <div id="tb-imp"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-ba">
+    <h2 id="t-ba">Cruceros que pasan por Buenos Aires y por las islas <span class="etiqueta t-programado">Programado</span></h2>
+    <p class="fuente-panel">Fuente: Administración General de Puertos y Agencia Nacional de Puertos y Navegación (ANPYN).
+      Son recaladas en Buenos Aires cuyo puerto anterior o siguiente son las islas. Tipo de dato: programado.</p>
+    <div class="mapa-y-lado">
+      <div class="grafico mapa" id="ba-mapa"></div>
+      <div id="ba-lado"></div>
+    </div>
+    <h3 class="subtitulo">Las recaladas, una por una (pasá el mouse sobre cada punto)</h3>
+    <div id="tb-ba"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-quien">
+    <h2 id="t-quien">Quién va: líneas, grupos, banderas y origen del capital</h2>
+    <p class="nota-panel">Los buques que pasan por Buenos Aires y por las islas, y qué más hacen en puertos argentinos según las otras bases. Origen del capital: elaboración propia, con su estado de verificación.</p>
+    <div id="tb-quien"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-geo">
+    <h2 id="t-geo">Islas Georgias del Sur <span class="etiqueta t-real">Real</span> <span class="etiqueta t-britanica">Fuente británica</span></h2>
+    <p class="fuente-panel" id="f-geo"></p>
+    <div class="grafico" id="g-geo"></div>
+    <div id="tb-geo"></div>
+  </section>
+</main>
+
+<script src="lib/d3.min.js"></script>
+<script src="js/malvinas.js"></script>
+<script src="js/analisis.js"></script>
+</body>
+</html>

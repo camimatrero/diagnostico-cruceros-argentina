@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noai, noimageai">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cruces y gráficos · Diagnóstico Cruceros en Argentina</title>
+<meta name="description" content="Cruces interactivos de recaladas de cruceros por puerto, temporada, línea y grupo, con tipo de dato y fuente.">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="envoltura">
+    <p class="sitio-nombre"><a href="index.html">Diagnóstico Cruceros en Argentina</a></p>
+    <nav class="menu" aria-label="Secciones">
+      <a href="index.html" class="inicio">Inicio</a>
+      <a href="cruces.html" aria-current="page">Cruces y gráficos</a>
+      <a href="rutas.html">Rutas e itinerarios</a>
+      <a href="indicadores.html">Indicadores económicos</a>
+      <a href="malvinas.html">Malvinas</a>
+      <a href="normativa.html">Normativa</a>
+      <a href="mapas/index.html">Mapas</a>
+    </nav>
+    <h1>Cruces y gráficos</h1>
+    <p class="bajada">Elegí qué comparar y qué medir. Cada puerto se muestra por separado porque sus datos son de distinto tipo: no se suman entre sí.</p>
+  </div>
+</header>
+
+<main id="principal" class="envoltura">
+  <section id="analisis" data-pagina="cruces" data-base="data/" aria-label="Análisis"></section>
+  <section class="controles" aria-label="Elegir el cruce">
+    <div class="campo">
+      <label for="medida">Qué medir</label>
+      <select id="medida"></select>
+    </div>
+    <div class="campo">
+      <label for="dim1">Agrupar por</label>
+      <select id="dim1"></select>
+    </div>
+    <div class="campo">
+      <label for="dim2">Separar en colores por (opcional)</label>
+      <select id="dim2"></select>
+    </div>
+    <div class="campo">
+      <label for="temporada">Temporada</label>
+      <select id="temporada"></select>
+    </div>
+    <div class="campo">
+      <label for="tope">Cuántas categorías mostrar</label>
+      <select id="tope">
+        <option value="10">Las 10 mayores (el resto, en “Otras”)</option>
+        <option value="20">Las 20 mayores (el resto, en “Otras”)</option>
+        <option value="0">Todas</option>
+      </select>
+    </div>
+    <fieldset class="casillas" id="bases">
+      <legend>Puertos (cada uno con su tipo de dato)</legend>
+    </fieldset>
+  </section>
+
+  <p id="aviso-medida" class="aviso" role="note"></p>
+  <div id="paneles" aria-live="polite"></div>
+</main>
+
+<script src="lib/d3.min.js"></script>
+<script src="js/cruces.js"></script>
+<script src="js/analisis.js"></script>
+</body>
+</html>
